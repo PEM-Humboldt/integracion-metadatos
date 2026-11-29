@@ -1,0 +1,92 @@
+[
+  {
+    "datasetFieldTypeName": "project",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "projectName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "projectShortName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "projectID",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "projectDescription",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "projectDesignDescription",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "projectStudyArea",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "projectFunding",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "contractor",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "contractCode",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "contractorName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "access",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "accessType",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "restrictionJustification",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "localCommunityParticipation",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "altered",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "restrictedUntil",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "acknowledgement",
+    "include": true,
+    "required": false
+  }
+]

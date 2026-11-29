@@ -1,0 +1,52 @@
+[
+  {
+    "datasetFieldTypeName": "externalReference",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "externalReferenceType",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "citationText",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "externalReferenceURL",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "externalReferenceDOI",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "externalReferenceOtherId",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "externalReferenceNote",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "externalEncoding",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "externalFileFormat",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "externalFileFormatVersion",
+    "include": false,
+    "required": false
+  }
+]

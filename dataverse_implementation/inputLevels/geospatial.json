@@ -1,0 +1,82 @@
+[
+  {
+    "datasetFieldTypeName": "geographicCoverageDescription",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geographicCoverage",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "country",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "state",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "city",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "otherGeographicCoverage",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geographicUnit",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geographicBoundingBox",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "westLongitude",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "eastLongitude",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "northLatitude",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "southLatitude",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "altitudeRange",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "minimumAltitude",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "maximumAltitude",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "wkt",
+    "include": false,
+    "required": false
+  }
+]

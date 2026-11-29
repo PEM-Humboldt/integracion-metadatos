@@ -1,0 +1,162 @@
+[
+  {
+    "datasetFieldTypeName": "emlShortName",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "coreType",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "subtype",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "purpose",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "introduction",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "gettingStarted",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "taxonomicCoverageDescription",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "taxonomicClassification",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "taxonRankName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "taxonRankValue",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "commonName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "taxonId",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "temporalCoverage",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "temporalCoverageType",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "simpleCalendarDate",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "initialCalendarDate",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "finalCalendarDate",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "formationPeriod",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "emlMethod",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "emlMethodStudyArea",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "emlMethodSampling",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "emlMethodQualityControl",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "emlMethodStep",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "emlMethodStepNumber",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "emlMethodStepDescription",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "specimenPreservationMethod",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "collectionData",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "collectionName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "parentCollectionIdentifier",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "collectionIdentifier",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "collectionCode",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "biologicalBiases",
+    "include": true,
+    "required": false
+  }
+]
