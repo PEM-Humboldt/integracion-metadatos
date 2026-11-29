@@ -545,6 +545,56 @@ lapply(allConfigs,function(x)all(x$field$fieldType %in% c("none","date","email",
 
 # Export formatted configuration files
 
+Los archivos se escriben directamente en las carpetas de
+`dataverse_implementation/`, las que usa el bootstrap de Dataverse:
+
+- `metadatablocks/<bloque>.tsv`: definición de los bloques de metadatos
+- `langBundles/<bloque>_es.properties`: traducciones de los bloques (los
+  bundles generales, `Bundle_es.properties` etc., no se generan aquí y
+  no se tocan)
+- `inputLevels/<bloque>.json`: visibilidad de los campos (columna
+  `Visible`), en el formato de
+  `PUT /api/dataverses/<alias>/inputLevels`. Contiene todos los campos
+  que no son obligatorios en el TSV, con `"include": true` (Visible =
+  Sí) o `false` (Visible = No) y `"required": false`. Se mandan todos,
+  no solo los ocultos, porque en Dataverse 6.10.1 esa llamada combina
+  con la configuración existente (los campos que no se mandan conservan
+  su valor) y rechaza una lista vacía: así, volver a aplicar los
+  archivos deja siempre la misma configuración. Los campos obligatorios
+  del TSV no se incluyen (no se pueden ocultar).
+
+Ocultar un campo solo lo quita de los formularios de creación y edición:
+se puede llenar por API y su valor es público una vez publicado el
+dataset (prueba en una instalación local de Dataverse 6.10.1,
+29/11/2026).
+
+Antes de escribir, se borran solo los archivos que genera esta función
+en esas carpetas (los `.tsv`, los `_es.properties` que no son bundles
+generales y los `.json` de `inputLevels/`), para que un bloque
+renombrado no deje archivos viejos.
+
+``` r
+valoresVisible <- c("Sí", "No")
+for(i in names(allConfigs))
+{
+  f <- allConfigs[[i]]$field
+  if(any(!f$Visible %in% valoresVisible))
+  {
+    warning("En el bloque ", i, " la columna Visible tiene valores distintos de \"Sí\" o \"No\" para:\n", paste(f$name[!f$Visible %in% valoresVisible], collapse="\n"))
+  }
+  if(any(f$Visible %in% "No" & f$required %in% TRUE))
+  {
+    warning("En el bloque ", i, " esos campos obligatorios están marcados como no visibles (no se pueden ocultar):\n", paste(f$name[f$Visible %in% "No" & f$required %in% TRUE], collapse="\n"))
+  }
+  hiddenParents <- f$name[f$Visible %in% "No" & f$name %in% f$parent]
+  visibleChildren <- f$name[f$parent %in% hiddenParents & !f$Visible %in% "No"]
+  if(length(visibleChildren) > 0)
+  {
+    warning("En el bloque ", i, " esos campos son visibles pero su campo padre no:\n", paste(visibleChildren, collapse="\n"))
+  }
+}
+```
+
 ``` r
 format1val<-function(x){if(is.na(x)){return("")};return(stringi::stri_escape_unicode(x))}
 formatValue<-function(x)
@@ -556,20 +606,18 @@ formatValue<-function(x)
 }
 formatRef<-function(x)
 {tolower(gsub(" ","_",x))}
-exportConfigFiles <- function(allConfigs, exportDir, fieldList, overwriteDir=T)
+generalBundles <- c("Bundle", "BuiltInRoles", "MimeTypeDisplay", "MimeTypeFacets", "staticSearchFields", "ValidationMessages")
+exportConfigFiles <- function(allConfigs, exportDir, fieldList, tsvDir="metadatablocks", langDir="langBundles", inputLevelsDir="inputLevels", keepBundles=generalBundles)
 {
-  if(dir.exists(exportDir))
+  for(d in file.path(exportDir, c(tsvDir, langDir, inputLevelsDir)))
   {
-    if(overwriteDir)
-    {
-      unlink(exportDir, recursive = TRUE)
-    }else{
-      stop("La carpeta", exportDir, "ya existe y el parametro overwriteDir no es verdadero")
-    }
+    dir.create(d, showWarnings = FALSE, recursive = TRUE)
   }
-  dir.create(exportDir)
-  dir.create(paste(exportDir,"langBundle",sep="/"))
-  dir.create(paste(exportDir,"metadata_tsv",sep="/"))
+  # Borrar solo los archivos generados por esta función
+  unlink(list.files(file.path(exportDir, tsvDir), pattern = "\\.tsv$", full.names = TRUE))
+  oldBundles <- list.files(file.path(exportDir, langDir), pattern = "_es\\.properties$", full.names = TRUE)
+  unlink(oldBundles[!sub("_es\\.properties$", "", basename(oldBundles)) %in% keepBundles])
+  unlink(list.files(file.path(exportDir, inputLevelsDir), pattern = "\\.json$", full.names = TRUE))
   
   allConfigs_base <- lapply(allConfigs,function(x)x)
   allConfigs_base <- lapply(allConfigs,function(x, f)
@@ -583,7 +631,7 @@ exportConfigFiles <- function(allConfigs, exportDir, fieldList, overwriteDir=T)
   blockNames<-sapply(allConfigs, function(x)x$block$name)
   for(i in 1:length(allConfigs))
   {
-    fileName<-paste(exportDir,"metadata_tsv",paste0(blockNames[i],".tsv"),sep="/")
+    fileName<-file.path(exportDir,tsvDir,paste0(blockNames[i],".tsv"))
     cat(paste(c("#metadataBlock", colnames(allConfigs_base[[i]]$block)), collapse="\t"),file=fileName)
     cat("\n",file=fileName,append=T)
     write.table(data.frame(`metadatablock`=NA, allConfigs_base[[i]]$block), file=fileName, quote=F, sep="\t", na = "",col.names=F, append=T,row.names = F)
@@ -598,7 +646,7 @@ exportConfigFiles <- function(allConfigs, exportDir, fieldList, overwriteDir=T)
   }
   for(i in 1:length(allConfigs))
   {
-    fileName<-paste(exportDir,"langBundle",paste0(blockNames[i],"_es.properties"),sep="/")
+    fileName<-file.path(exportDir,langDir,paste0(blockNames[i],"_es.properties"))
     cat(fileName,"\n")
     cat("metadatablock.name=",format1val(allConfigs[[i]]$block$traducción_name),"\n",sep="",file=fileName)
     cat("metadatablock.displayName=",format1val(allConfigs[[i]]$block$traducción_displayName),"\n",sep="",file=fileName, append=T)
@@ -611,15 +659,23 @@ exportConfigFiles <- function(allConfigs, exportDir, fieldList, overwriteDir=T)
       cat(paste("controlledvocabulary.",allConfigs[[i]]$contrVoc$DatasetField,".",formatRef(allConfigs[[i]]$contrVoc$Value),"=",formatValue(allConfigs[[i]]$contrVoc$traducción_Value),sep="",collapse="\n"),file=fileName,append=T)
     }
   }
+  for(i in 1:length(allConfigs))
+  {
+    f <- allConfigs[[i]]$field
+    f <- f[!f$required %in% TRUE, ]
+    inputLevels <- data.frame(datasetFieldTypeName = f$name, include = !f$Visible %in% "No", required = rep(FALSE, nrow(f)))
+    fileName <- file.path(exportDir, inputLevelsDir, paste0(blockNames[i], ".json"))
+    jsonlite::write_json(inputLevels, fileName, pretty = TRUE)
+  }
 }
-exportConfigFiles(allConfigs = allConfigs, exportDir = "../../data_metadatos_catalogos/exportConfig/", fieldList=validaciones_fields)
+exportConfigFiles(allConfigs = allConfigs, exportDir = ".", fieldList=validaciones_fields)
 ```
 
-    ../../data_metadatos_catalogos/exportConfig//langBundle/citation_es.properties 
-    ../../data_metadatos_catalogos/exportConfig//langBundle/institutional_es.properties 
-    ../../data_metadatos_catalogos/exportConfig//langBundle/geospatial_es.properties 
-    ../../data_metadatos_catalogos/exportConfig//langBundle/LocalContextsCVoc_es.properties 
-    ../../data_metadatos_catalogos/exportConfig//langBundle/externalReferences_es.properties 
-    ../../data_metadatos_catalogos/exportConfig//langBundle/geographic_es.properties 
-    ../../data_metadatos_catalogos/exportConfig//langBundle/biologicalMetadata_es.properties 
-    ../../data_metadatos_catalogos/exportConfig//langBundle/socialscience_es.properties 
+    ./langBundles/citation_es.properties 
+    ./langBundles/institutional_es.properties 
+    ./langBundles/geospatial_es.properties 
+    ./langBundles/LocalContextsCVoc_es.properties 
+    ./langBundles/externalReferences_es.properties 
+    ./langBundles/geographic_es.properties 
+    ./langBundles/biologicalMetadata_es.properties 
+    ./langBundles/socialscience_es.properties 

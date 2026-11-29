@@ -1,0 +1,202 @@
+[
+  {
+    "datasetFieldTypeName": "spatialRepresentationType",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "topicCategory",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "presentationForm",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geogPurpose",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geogDatasetStatus",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "maintenanceAndUpdateFrequency",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geogDateRange",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geogStartDate",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geogEndDate",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geogSoftware",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geogSoftwareName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geogSoftwareVersion",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "referenceSystemIdentifier",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "distributionFormat",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geogOnlineService",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "equivalentScale",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "topologyLevel",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geometricObjects",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geometricObjectType",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geometricObjectCount",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "resolutionDistance",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "resolutionDistanceValue",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "resolutionDistanceUnit",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "coverageDescription",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "coverageContentType",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "attributeDescription",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "satelliteScene",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "pathrowReference",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "pathrow",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "gridSpatialRepresentation",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "numberOfDimensions",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "cellGeometry",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "transformationParameterAvailability",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geographicQualityControl",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "lineage",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "geographicBiases",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "illustration",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "illustrationFile",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "illustrationDescription",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "illustrationFormat",
+    "include": false,
+    "required": false
+  }
+]

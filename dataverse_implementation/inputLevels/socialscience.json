@@ -1,0 +1,177 @@
+[
+  {
+    "datasetFieldTypeName": "unitOfAnalysis",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "universe",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "timeMethod",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "soc_timePeriodCovered",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "soc_timePeriodCoveredStart",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "soc_timePeriodCoveredEnd",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "soc_dateOfCollection",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "soc_dateOfCollectionStart",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "soc_dateOfCollectionEnd",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "frequencyOfDataCollection",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "dataCollector",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "collectorTraining",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "samplingProcedure",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "targetSampleSize",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "targetSampleActualSize",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "targetSampleSizeFormula",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "deviationsFromSampleDesign",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "collectionMode",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "researchInstrument",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "socioEcologicalTemplate",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "socioEcologicalTemplateVersion",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "dataCollectionSituation",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "actionsToMinimizeLoss",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "controlOperations",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "weighting",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "cleaningOperations",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "datasetLevelErrorNotes",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "responseRate",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "samplingErrorEstimates",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "otherDataAppraisal",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "socialScienceNotes",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "socialScienceNotesType",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "socialScienceNotesSubject",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "socialScienceNotesText",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "socialScienceBiases",
+    "include": true,
+    "required": false
+  }
+]

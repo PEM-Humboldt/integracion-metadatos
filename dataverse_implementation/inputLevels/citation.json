@@ -1,0 +1,357 @@
+[
+  {
+    "datasetFieldTypeName": "subtitle",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "alternativeTitle",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "alternativeURL",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "otherId",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "otherIdAgency",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "otherIdValue",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "authorAffiliation",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "authorIdentifierScheme",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "authorIdentifier",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "datasetContactName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "datasetContactAffiliation",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "dsDescriptionDate",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "keyword",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "keywordValue",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "keywordTermURI",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "keywordVocabulary",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "keywordVocabularyURI",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "topicClassification",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "topicClassValue",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "topicClassVocab",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "topicClassVocabURI",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "publication",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "publicationRelationType",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "publicationCitation",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "publicationIDType",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "publicationIDNumber",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "publicationURL",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "notesText",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "language",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "producer",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "producerAffiliation",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "producerAbbreviation",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "producerURL",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "producerLogoURL",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "productionDate",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "productionPlace",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "contributor",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "contributorType",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "contributorName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "grantNumber",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "grantNumberAgency",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "grantNumberValue",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "distributor",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "distributorName",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "distributorAffiliation",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "distributorAbbreviation",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "distributorURL",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "distributorLogoURL",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "distributionDate",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "depositor",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "dateOfDeposit",
+    "include": true,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "timePeriodCovered",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "timePeriodCoveredStart",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "timePeriodCoveredEnd",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "dateOfCollection",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "dateOfCollectionStart",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "dateOfCollectionEnd",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "kindOfData",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "series",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "seriesName",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "seriesInformation",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "software",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "softwareName",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "softwareVersion",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "relatedMaterial",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "relatedDatasets",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "otherReferences",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "dataSources",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "originOfSources",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "characteristicOfSources",
+    "include": false,
+    "required": false
+  },
+  {
+    "datasetFieldTypeName": "accessToSources",
+    "include": false,
+    "required": false
+  }
+]
