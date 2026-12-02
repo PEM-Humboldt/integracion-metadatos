@@ -1,0 +1,16 @@
+{
+ "archivo": "ejemplos/2_registros_biologicos/salida/dwca.zip",
+ "para_el_ipt": {
+  "nombre_corto": "fpv-guajira_peces_flamencos",
+  "tipo": "Occurrence",
+  "subtipo": "Specimen"
+ },
+ "archivos": {
+  "occurrence.txt": {
+   "papel": "core",
+   "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+   "filas": 85
+  }
+ },
+ "avisos": []
+}

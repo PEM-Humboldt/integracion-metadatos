@@ -1,0 +1,605 @@
+<!-- Datos personales reemplazados por valores ficticios (pruebas/anonimizar_ejemplos.py) -->
+<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1"
+         xmlns:dc="http://purl.org/dc/terms/"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.1/eml.xsd"
+         packageId="https://i2d.humboldt.org.co/resource?id=fpv-guajira_peces_flamencos/v1.3" system="http://gbif.org" scope="system"
+         xml:lang="spa">
+
+<dataset>
+  <alternateIdentifier>https://i2d.humboldt.org.co/resource?r=fpv-guajira_peces_flamencos</alternateIdentifier>
+  <title xml:lang="spa">Registros biológicos de peces de agua dulce del Santuario de Fauna y Flora los Flamencos,  La Guajira – FPV Guajira</title>
+      <creator>
+    <individualName>
+      <surName>Comunidad Loma Fresca</surName>
+    </individualName>
+    <organizationName>Comunidad Loma Fresca</organizationName>
+    <positionName>Comunidad</positionName>
+    <address>
+        <city>Riohacha</city>
+        <administrativeArea>La Guajira</administrativeArea>
+        <country>CO</country>
+    </address>
+      </creator>
+      <creator>
+    <individualName>
+      <surName>Consejo Comunitario Ancestral Afrodescendiente de Camarones</surName>
+    </individualName>
+    <organizationName>Consejo Comunitario Ancestral Afrodescendiente de Camarones</organizationName>
+    <positionName>Consejo Comunitario Ancestral</positionName>
+    <address>
+        <city>Riohacha</city>
+        <administrativeArea>La Guajira</administrativeArea>
+        <country>CO</country>
+    </address>
+      </creator>
+      <creator>
+    <individualName>
+      <surName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Instituto de investigación</positionName>
+    <address>
+        <deliveryPoint>Calle 72 #  12 - 65 Piso 7</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <postalCode>110231</postalCode>
+        <country>CO</country>
+    </address>
+      </creator>
+      <creator>
+    <individualName>
+      <surName>Parques Nacionales Naturales de Colombia</surName>
+    </individualName>
+    <organizationName>Parques Nacionales Naturales de Colombia</organizationName>
+    <positionName>Autoridad ambiental</positionName>
+    <address>
+        <deliveryPoint>Calle 74 No. 11-81</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <country>CO</country>
+    </address>
+      </creator>
+      <metadataProvider>
+    <individualName>
+        <givenName>Mengano</givenName>
+      <surName>Fernández</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Investigadora asistente</positionName>
+    <address>
+        <deliveryPoint>Cra. 8 #15-68</deliveryPoint>
+        <city>Villa de Leyva</city>
+        <administrativeArea>Boyacá</administrativeArea>
+        <country>CO</country>
+    </address>
+    <electronicMailAddress>example3@providor.example</electronicMailAddress>
+      </metadataProvider>
+      <associatedParty>
+    <individualName>
+        <givenName>Zutanita</givenName>
+      <surName>Martínez</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Curador de datos colecciones Biológicas</positionName>
+    <address>
+        <deliveryPoint>Cra 8 # 15-08</deliveryPoint>
+        <city>Villa de Leyva</city>
+        <administrativeArea>Boyacá</administrativeArea>
+        <postalCode>154001</postalCode>
+        <country>CO</country>
+    </address>
+    <electronicMailAddress>example4@providor.example</electronicMailAddress>
+    <role>reviewer</role>
+      </associatedParty>
+      <associatedParty>
+    <individualName>
+        <givenName>Perencejo</givenName>
+      <surName>López</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Investigador asistente</positionName>
+    <address>
+        <deliveryPoint>Cr 8 #15-08, Claustro san Agustín, Instituto Humboldt</deliveryPoint>
+        <city>Villa de Leyva</city>
+        <administrativeArea>Boyacá</administrativeArea>
+        <postalCode>154001</postalCode>
+        <country>CO</country>
+    </address>
+    <electronicMailAddress>example5@providor.example</electronicMailAddress>
+    <role>author</role>
+      </associatedParty>
+      <associatedParty>
+    <individualName>
+        <givenName>Juanita</givenName>
+      <surName>Sánchez</surName>
+    </individualName>
+    <organizationName>Consejo Comunitario Ancestral Afrodescendiente de Camarones</organizationName>
+    <positionName>Lider comunitario afro</positionName>
+    <address>
+        <deliveryPoint>Corregimiento de Camarones</deliveryPoint>
+        <city>Riohacha</city>
+        <administrativeArea>La Guajira</administrativeArea>
+        <postalCode>440001</postalCode>
+        <country>CO</country>
+    </address>
+    <role>author</role>
+      </associatedParty>
+      <associatedParty>
+    <individualName>
+        <givenName>Sutano</givenName>
+      <surName>Ortiz</surName>
+    </individualName>
+    <organizationName>Parques Nacionales Naturales de Colombia</organizationName>
+    <positionName>Funcionario - Acompañamiento SFF Los Flamencos</positionName>
+    <address>
+        <deliveryPoint>Corregimiento de Camarones</deliveryPoint>
+        <city>Riohacha</city>
+        <administrativeArea>La Guajira</administrativeArea>
+        <postalCode>440001</postalCode>
+        <country>CO</country>
+    </address>
+    <role>contentProvider</role>
+      </associatedParty>
+      <associatedParty>
+    <individualName>
+      <surName>Infraestructura Institucional de Datos</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <address>
+        <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <postalCode>110321</postalCode>
+        <country>CO</country>
+    </address>
+    <phone>3202767</phone>
+    <electronicMailAddress>i2d@humboldt.org.co</electronicMailAddress>
+    <onlineUrl>http://www.humboldt.org.co</onlineUrl>
+    <role>custodianSteward</role>
+      </associatedParty>
+      <associatedParty>
+    <individualName>
+        <givenName>Mariquita</givenName>
+      <surName>Herrera</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Investigador</positionName>
+    <address>
+        <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <postalCode>110321</postalCode>
+    </address>
+    <electronicMailAddress>example6@providor.example</electronicMailAddress>
+    <role>author</role>
+      </associatedParty>
+      <associatedParty>
+    <individualName>
+        <givenName>Panchito</givenName>
+      <surName>Vargas</surName>
+    </individualName>
+    <organizationName>Comunidad Loma Fresca</organizationName>
+    <positionName>Autoridad tradicional</positionName>
+    <address>
+        <city>Riohacha</city>
+        <administrativeArea>La Guajira</administrativeArea>
+        <country>CO</country>
+    </address>
+    <role>author</role>
+      </associatedParty>
+      <associatedParty>
+    <individualName>
+        <givenName>Rosita</givenName>
+      <surName>Castro</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Investigadora</positionName>
+    <address>
+        <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <postalCode>110321</postalCode>
+    </address>
+    <electronicMailAddress>example7@providor.example</electronicMailAddress>
+    <role>principalInvestigator</role>
+      </associatedParty>
+      <associatedParty>
+    <individualName>
+        <givenName>Pedrito</givenName>
+      <surName>Mendoza</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Investigador</positionName>
+    <address>
+        <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <postalCode>110321</postalCode>
+    </address>
+    <role>contentProvider</role>
+      </associatedParty>
+  <pubDate>
+      2026-06-01
+  </pubDate>
+  <language>spa</language>
+  <abstract>
+    <para>I2D-BIO_2026_020. El presente conjunto de datos reporta la distribución de la abundancia de 449 individuos de peces dulceacuícolas, capturados  en diez (10) puntos de muestreo, ubicados en ecosistemas de lagunas costeras, pantanos dulceacuícolas y salobres y los brazos de la desembocadura del río Camarones, al interior del Santuario de Flora y Fauna Los Flamencos; ubicado en el corregimiento de Camarones, en el distrito de Riohacha, departamento de La Guajira, Colombia. los ejemplares colectados se encuentran depositados en la Colección de Peces de Agua Dulce del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH-P), en el claustro San Agustín, en Villa de Leyva.</para>
+  </abstract>
+      <keywordSet>
+            <keyword>Occurrence</keyword>
+        <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+      </keywordSet>
+      <keywordSet>
+            <keyword>Specimen</keyword>
+        <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+      </keywordSet>
+      <keywordSet>
+            <keyword>Diversidad íctica; peces dulceacuícolas</keyword>
+            <keyword>marinos y estuarinos del santuario de Flora y Fauna Los Flamencos .</keyword>
+        <keywordThesaurus>n/a</keywordThesaurus>
+      </keywordSet>
+  <intellectualRights>
+    <para>La I2D se compromete a no compartir la información por un tiempo definido. El investigador principal debe determinar la fecha de liberación para que la I2D pueda compartir la información. Después de dicha fecha el tipo de acceso debe ser redefinido teniendo en cuenta los otros tipos de acceso. <ulink url="https://sites.google.com/humboldt.org.co/i2dwiki/licencia-i2d"><citetitle>Restringido temporalmente</citetitle></ulink>.</para>
+  </intellectualRights>
+  <coverage>
+      <geographicCoverage>
+          <geographicDescription>Los muestreos se llevaron a cabo al interior del Santuario de Flora y Fauna Los Flamencos, en el corregimiento 
+de Camarones, distrito de Riohacha, La Guajira, Colombia. Los diez puntos de muestreo se ubicaron sobre las lagunas costeras de &quot;Laguna Grande&quot; y &quot;Navío Quebrado&quot;, los brazos que forma la desembocadura del río Camarones cuando desemboca en la laguna &quot;&quot;Navío Quebrado&quot;&quot; y un pantano de origen fluvial llamado el &quot;pantano de Zequiel&quot;.</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-72.927</westBoundingCoordinate>
+          <eastBoundingCoordinate>-72.851</eastBoundingCoordinate>
+          <northBoundingCoordinate>11.434</northBoundingCoordinate>
+          <southBoundingCoordinate>11.394</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+          <temporalCoverage>
+              <rangeOfDates>
+                  <beginDate>
+                    <calendarDate>2025-10-26</calendarDate>
+                  </beginDate>
+                <endDate>
+                  <calendarDate>2025-10-30</calendarDate>
+                </endDate>
+              </rangeOfDates>
+          </temporalCoverage>
+          <taxonomicCoverage>
+              <generalTaxonomicCoverage>Los individuos colectados pertenecen a 37 especies, 32 géneros y 23 familias, distribuidas en 13 órdenes.</generalTaxonomicCoverage>
+              <taxonomicClassification>
+                  <taxonRankName>genus</taxonRankName>
+                <taxonRankValue>Anchoa sp	.</taxonRankValue>
+                  <commonName>Anchoa | Sardina</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Anchovia clupeoides</taxonRankValue>
+                  <commonName>Anchoa | Sardina</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Anchoviella elongata</taxonRankValue>
+                  <commonName>Anchoa | Sardina</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Andinoacara latifrons</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Bathygobius soportator</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Cathorops wayuu</taxonRankValue>
+                  <commonName>Bagre | Pechito</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Centropomus ensiferus</taxonRankValue>
+                  <commonName>Róbalo</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>genus</taxonRankName>
+                <taxonRankValue>Centropomus sp.</taxonRankValue>
+                  <commonName>Róbalo</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Centropomus undecimalis</taxonRankValue>
+                  <commonName>Róbalo</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>genus</taxonRankName>
+                <taxonRankValue>Characidae</taxonRankValue>
+                  <commonName>Sardina</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Citharichthys spilopterus</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Creagrutus affinis</taxonRankValue>
+                  <commonName>Sardina</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Ctenogobius boleosoma</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Ctenolucius hujeta</taxonRankValue>
+                  <commonName>Agujeto</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Cyprinodon variegatus</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Dormitator maculatus</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Eleotris amblyopsis</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Elops saurus</taxonRankValue>
+                  <commonName>Macabí</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Eucinostomus harengulus</taxonRankValue>
+                  <commonName>Mojarra</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Eucinostomus jonesii</taxonRankValue>
+                  <commonName>Mojarra</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Eucinostomus sp.</taxonRankValue>
+                  <commonName>Mojarra</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Eugerres plumieri</taxonRankValue>
+                  <commonName>Mojarra</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>family</taxonRankName>
+                <taxonRankValue>Gobiidae</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>family</taxonRankName>
+                <taxonRankValue>Loricariidae</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Megalops atlanticus</taxonRankValue>
+                  <commonName>Tarpon</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Mugil incilis</taxonRankValue>
+                  <commonName>Lisa</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Mugil liza</taxonRankValue>
+                  <commonName>Lisa</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Oreochromis niloticus</taxonRankValue>
+                  <commonName>Mojarra pateada</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>genus</taxonRankName>
+                <taxonRankValue>Poecilia sp.</taxonRankValue>
+                  <commonName>Gupi</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Prochilodus reticulatus</taxonRankValue>
+                  <commonName>Bocachico</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Rhonciscus crocro</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Roeboides dayi</taxonRankValue>
+                  <commonName>Sardina</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>family</taxonRankName>
+                <taxonRankValue>Scianidae</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>genus</taxonRankName>
+                <taxonRankValue>Sicydium</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Synbranchus marmoratus</taxonRankValue>
+                  <commonName>Anguilla</commonName>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>species</taxonRankName>
+                <taxonRankValue>Trachinotus falcatus</taxonRankValue>
+                  <commonName>Pámpano</commonName>
+              </taxonomicClassification>
+          </taxonomicCoverage>
+  </coverage>
+  <maintenance>
+    <description>
+      <para></para>
+    </description>
+    <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+  </maintenance>
+
+      <contact>
+    <individualName>
+        <givenName>Lolita</givenName>
+      <surName>Suárez</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Investigador</positionName>
+    <address>
+        <deliveryPoint>Calle 72 #  12 - 65 Piso 7</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <postalCode>110231</postalCode>
+        <country>CO</country>
+    </address>
+    <electronicMailAddress>example8@providor.example</electronicMailAddress>
+      </contact>
+      <contact>
+    <individualName>
+        <givenName>Pepito</givenName>
+      <surName>Gómez</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Curadora de la Colección de Peces de Agua Dulce</positionName>
+    <address>
+        <deliveryPoint>Cr 8 #15-08, Claustro san Agustín, Instituto Humboldt</deliveryPoint>
+        <city>Villa de Leyva</city>
+        <administrativeArea>Boyacá</administrativeArea>
+        <postalCode>154001</postalCode>
+        <country>CO</country>
+    </address>
+    <electronicMailAddress>example9@providor.example</electronicMailAddress>
+      </contact>
+      <contact>
+    <individualName>
+        <givenName>Rosita</givenName>
+      <surName>Castro</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Investigadora</positionName>
+    <address>
+        <deliveryPoint>Calle 72 #  12 - 65 Piso 7</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <postalCode>110231</postalCode>
+        <country>CO</country>
+    </address>
+    <electronicMailAddress>example7@providor.example</electronicMailAddress>
+      </contact>
+      <contact>
+    <individualName>
+        <givenName>Fulanita</givenName>
+      <surName>Fernández</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Investigadora</positionName>
+    <address>
+        <deliveryPoint>Calle 72 #  12 - 65 Piso 7</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <postalCode>110231</postalCode>
+        <country>CO</country>
+    </address>
+    <electronicMailAddress>example10@providor.example</electronicMailAddress>
+      </contact>
+      <contact>
+    <individualName>
+        <givenName>Mengano</givenName>
+      <surName>Martínez</surName>
+    </individualName>
+    <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    <positionName>Investigador</positionName>
+    <address>
+        <deliveryPoint>Calle 72 #  12 - 65 Piso 7</deliveryPoint>
+        <city>Bogotá, D.C.</city>
+        <administrativeArea>Bogotá, D.C.</administrativeArea>
+        <postalCode>110231</postalCode>
+        <country>CO</country>
+    </address>
+    <electronicMailAddress>example11@providor.example</electronicMailAddress>
+      </contact>
+  <methods>
+        <methodStep>
+          <description>
+            <para>La captura de peces se realizó mediante la combinación de dos artes de pesca i) equipo de electropesca SAMUS – 725 MP, este método de colecta está condicionado por la conductividad del agua y se utilizó en arroyos con flujo constante del agua y efectuando a contracorriente (aguas arriba), en un transecto lineal de 100 m, respaldado por una red de arrastre operada por dos personas</para>
+          </description>
+        </methodStep>
+        <methodStep>
+          <description>
+            <para>ii) arrastres, con una red de 4 m de longitud por 1.2 m de alto y 3 mm de abertura de malla, realizando arrastres en márgenes con pendiente leve.</para>
+          </description>
+        </methodStep>
+        <methodStep>
+          <description>
+            <para>Los peces capturados fueron anestesiados con Eugenol al 1%, siguiendo el protocolo propuesto por Ortega Torres et al., 2014,</para>
+          </description>
+        </methodStep>
+        <methodStep>
+          <description>
+            <para>Luego se hizo el registro fotográfico de los animales en vivo y se realizó la selección de ejemplares por especie para la toma de muestras de tejidos siguiendo a González &amp; Arenas-Castro (2017), para posteriormente ser fijados en formol al 10%.</para>
+          </description>
+        </methodStep>
+      <sampling>
+        <studyExtent>
+          <description>
+            <para>Área de influencia del Santuario de Fauna y Flora Los Flamencos - FPV Guajira.</para>
+          </description>
+        </studyExtent>
+        <samplingDescription>
+          <para>Se realizó la medición in situ de parámetros fisicoquímicos del agua en los puntos de muestreos seleccionados como temperatura del agua (C°), oxígeno disuelto (mg/L), potencial de Hidrógeno (pH) y conductividad (μS/cm), utilizando un equipo multiparámetro HI98194 marca HANNA, adicionalmente, se registraron los datos de localidad, altitud (msnm) y coordenadas geográficas para cada punto de muestreo, por medio de un GPS Garmin 64x. En cada estación se realizó la descripción cualitativa de la complejidad estructural del hábitat, cobertura del dosel, vegetación riparia, tipo de sustrato, profundidad (m) y ancho (m) de los ecosistemas acuáticos de interés. Esta descripción estuvo respaldada por fotografías de alta resolución (no inferiores a 10 Megapíxeles), las cuales documentan el aspecto arriba y aguas abajo de cada ecosistema acuatico muestreado. La información esta dispuesta en el formato de campo de la Colección de Peces de Agua Dulce del Instituto Humboldt.</para>
+        </samplingDescription>
+      </sampling>
+  </methods>
+  <project id="FPV-GUAJIRA">
+    <title>Conexión Biocultural Convenio 184-2024 (Numeración I. Humboldt 24-303) Nodo Guajira (2025)</title>
+      <personnel>
+        <individualName>
+            <givenName>Lolita</givenName>
+          <surName>Suárez</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <abstract>
+        <para>El proyecto busca fortalecer la efectividad en el manejo integrado del sistema de áreas protegidas y de otras áreas estratégicas para la conectividad ecológica, con el fin de configurar territorios sostenibles y resilientes frente al cambio climático en la ecorregión de La Guajira. Se enmarca en la misionalidad del Instituto Humboldt, incorporando el enfoque biocultural y respetando las dinámicas propias de los pueblos indígenas, de acuerdo con sus necesidades de conservación. Así, se contribuirá a la conformación de entornos ambientalmente saludables y resilientes. La iniciativa será gestionada ante el Fondo para la Vida y la Conservación y tendrá una duración de 12 meses.</para>
+      </abstract>
+      <funding>
+        <para>FONDO PARA LA VIDA Y LA BIODIVERSIDAD, Convenio 24-303</para>
+      </funding>
+      <studyAreaDescription>
+        <descriptor name="generic"
+                    citableClassificationSystem="false">
+          <descriptorValue>Área de influencia del Santuario de Fauna y Flora Los Flamencos - FPV Guajira.</descriptorValue>
+        </descriptor>
+      </studyAreaDescription>
+  </project>
+</dataset>
+  <additionalMetadata>
+    <metadata>
+      <gbif>
+          <dateStamp>2026-04-16T04:26:04.537+00:00</dateStamp>
+          <hierarchyLevel>dataset</hierarchyLevel>
+            <citation>Comunidad Loma Fresca, Consejo Comunitario Ancestral Afrodescendiente de Camarones, Instituto de Investigación de Recursos Biológicos Alexander von Humboldt, Parques Nacionales Naturales de Colombia (2026): Registros biológicos de peces de agua dulce del Santuario de Fauna y Flora los Flamencos,  La Guajira – FPV Guajira. v1.2. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Dataset/Occurrence. https://i2d.humboldt.org.co/resource?r=fpv-guajira_peces_flamencos&amp;amp;v=1.2</citation>
+          <bibliography>
+                <citation identifier="ISBN obra digital: 978-958-5418-18-9 ">González M. A., Arenas-Castro H. (Eds). 2017. Recolección de tejidos biológicos para análisis genéticos. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Bogotá, D. C., Colombia. 33 pp.</citation>
+                <citation identifier="ISBN: 978-612-4174-15-5">Ortega Torres H, Correa Roldán V, Hidalgo Del Águila M. (2014). Métodos de colecta, identificación y análisis de comunidades biológicas: plancton, perifiton, bentos (macroinvertebrados) y necton (peces) en aguas continentales del Perú. Universidad Nacional Mayor de San Marcos.</citation>
+          </bibliography>
+              <collection>
+                  <parentCollectionIdentifier>IAvH-P</parentCollectionIdentifier>
+                  <collectionIdentifier>https://scientific-collections.gbif.org/collection/f707aa14-d87b-4fec-a081-28f3e4ec6a6f</collectionIdentifier>
+                <collectionName>Colección de Peces de Agua Dulce</collectionName>
+              </collection>
+              <collection>
+                  <parentCollectionIdentifier>IAvH-P</parentCollectionIdentifier>
+                  <collectionIdentifier>Registro Nacional de Colecciones Biológicas: 003</collectionIdentifier>
+                <collectionName>Colección de Peces de Agua Dulce</collectionName>
+              </collection>
+                <specimenPreservationMethod>alcohol</specimenPreservationMethod>
+          <dc:replaces>https://i2d.humboldt.org.co/resource?id=fpv-guajira_peces_flamencos/v1.3.xml</dc:replaces>
+      </gbif>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

@@ -1,0 +1,10 @@
+comprobacion,resultado,detalle
+archivos de datos,igual,"original: ['distribution.txt', 'taxon.txt']; rehecho: ['distribution.txt', 'taxon.txt']"
+distribution.txt: papel,igual,extension / extension
+distribution.txt: rowType,igual,http://rs.gbif.org/terms/1.0/Distribution / http://rs.gbif.org/terms/1.0/Distribution
+distribution.txt: términos por índice,igual,
+distribution.txt: filas de datos,igual,16 / 16 filas
+taxon.txt: papel,igual,core / core
+taxon.txt: rowType,igual,http://rs.tdwg.org/dwc/terms/Taxon / http://rs.tdwg.org/dwc/terms/Taxon
+taxon.txt: términos por índice,igual,
+taxon.txt: filas de datos,igual,16 / 16 filas

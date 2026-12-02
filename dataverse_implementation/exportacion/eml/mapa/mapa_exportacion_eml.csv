@@ -1,0 +1,157 @@
+block,field,parent,fieldType,allowmultiples,required,valores_ejemplos,en_exportacion,estado,regla,ruta_eml
+citation,title,,text,FALSE,TRUE,2,eml.xml,directo,,dataset/title
+citation,subtitle,,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,alternativeTitle,,text,TRUE,FALSE,0,eml.xml,directo,→ dataset/shortName (EML 2.2.0).,dataset/shortName
+citation,alternativeURL,,url,FALSE,FALSE,0,no,regenerado por el IPT,El IPT escribe su propia URL del recurso en alternateIdentifier.,
+citation,otherId,,none,TRUE,FALSE,2,no,contenedor,,
+citation,otherIdAgency,otherId,text,FALSE,FALSE,2,no,regenerado por el IPT,El IPT construye el packageId.,@packageId
+citation,otherIdValue,otherId,text,FALSE,FALSE,2,no,regenerado por el IPT,El IPT construye el packageId.,@packageId
+citation,author,,none,TRUE,TRUE,2,eml.xml,contenedor,,
+citation,authorName,author,text,FALSE,TRUE,5,eml.xml,parcial,Los nombres vuelven al texto de la cita; el resto de la cita escrita a mano depende de la decisión sobre ese texto.,additionalMetadata/metadata/gbif/citation
+citation,authorAffiliation,author,text,FALSE,FALSE,0,eml.xml,no aplica,Sin valor en la migración.,
+citation,authorIdentifierScheme,author,text,FALSE,FALSE,0,no,no aplica,Sin valor en la migración.,
+citation,authorIdentifier,author,text,FALSE,FALSE,0,no,no aplica,Sin valor en la migración.,
+citation,datasetContact,,none,TRUE,TRUE,2,eml.xml,contenedor,,
+citation,datasetContactName,datasetContact,text,FALSE,FALSE,6,eml.xml,parcial,"Dirección, teléfono, cargo y onlineUrl no tienen destino; los pointOfContact de associatedParty se exportarían como contact.",dataset/contact/individualName/givenName | dataset/contact/individualName/surName | dataset/associatedParty/individualName/givenName | dataset/associatedParty/individualName/surName | dataset/associatedParty/organizationName | dataset/associatedParty/role
+citation,datasetContactAffiliation,datasetContact,text,FALSE,FALSE,6,eml.xml,parcial,Se exporta la organización normalizada.,dataset/contact/organizationName
+citation,datasetContactEmail,datasetContact,email,FALSE,TRUE,6,eml.xml,directo,Salvo el correo de respaldo: los 23 contactos con i2d@humboldt.org.co no tenían correo en el EML original.,dataset/contact/electronicMailAddress | dataset/associatedParty/electronicMailAddress
+citation,dsDescription,,none,TRUE,TRUE,2,eml.xml,contenedor,,
+citation,dsDescriptionValue,dsDescription,textbox,FALSE,TRUE,2,eml.xml,con regla,"→ dataset/abstract. <p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/abstract/para
+citation,dsDescriptionDate,dsDescription,date,FALSE,FALSE,2,no,regenerado por el IPT,El IPT escribe pubDate al publicar.,dataset/pubDate
+citation,subject,,text,TRUE,TRUE,2,no,no aplica,Sin fuente: nada que exportar.,
+citation,keyword,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+citation,keywordValue,keyword,text,FALSE,FALSE,7,eml.xml,parcial,Se exporta una palabra por valor: el texto original con separadores (16 valores en las últimas versiones) no se recupera. Los valores GBIF vuelven a su conjunto por keywordVocabulary.,dataset/keywordSet/keyword
+citation,keywordTermURI,keyword,url,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,keywordVocabulary,keyword,text,FALSE,FALSE,4,eml.xml,con regla,Las palabras se agrupan por tesauro en keywordSet; los tesauros de relleno (N/A…) no se recuperan.,dataset/keywordSet/keywordThesaurus
+citation,keywordVocabularyURI,keyword,url,FALSE,FALSE,4,eml.xml,con regla,Se añade al texto del tesauro.,dataset/keywordSet/keywordThesaurus
+citation,topicClassification,,none,TRUE,FALSE,0,no,contenedor,,
+citation,topicClassValue,topicClassification,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,topicClassVocab,topicClassification,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,topicClassVocabURI,topicClassification,url,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,publication,,none,TRUE,FALSE,0,no,contenedor,,
+citation,publicationRelationType,publication,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,publicationCitation,publication,textbox,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,publicationIDType,publication,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,publicationIDNumber,publication,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,publicationURL,publication,url,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,notesText,,textbox,FALSE,FALSE,0,eml.xml,directo,→ dataset/additionalInfo. Las unidades curatoriales (jgtiCuratorialUnit) no se reconstruyen (propuesta del 05/11/2026; archivo externo).,dataset/additionalInfo/para
+citation,language,,text,TRUE,FALSE,2,eml.xml,con regla,Valor del vocabulario → código ISO 639-2 por la columna identifier.,dataset/language
+citation,producer,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+citation,producerName,producer,text,FALSE,TRUE,9,eml.xml,parcial,→ creator. Los associatedParty y personnel con rol author se exportarían también como creator: el elemento original no vuelve.,dataset/creator/individualName/givenName | dataset/creator/individualName/surName | dataset/creator/organizationName | dataset/associatedParty/individualName/givenName | dataset/associatedParty/individualName/surName | dataset/associatedParty/organizationName | dataset/associatedParty/role | dataset/project/personnel/individualName/givenName | dataset/project/personnel/individualName/surName | dataset/project/personnel/role
+citation,producerAffiliation,producer,text,FALSE,FALSE,5,eml.xml,con regla,→ organizationName del creator.,
+citation,producerAbbreviation,producer,text,FALSE,FALSE,1,no,no aplica,Sin fuente: nada que exportar.,
+citation,producerURL,producer,url,FALSE,FALSE,1,eml.xml,no aplica,Sin fuente: nada que exportar.,
+citation,producerLogoURL,producer,url,FALSE,FALSE,1,no,no aplica,Sin fuente: nada que exportar.,
+citation,productionDate,,date,FALSE,FALSE,0,no,regenerado por el IPT,dateStamp lo escribe el IPT.,
+citation,productionPlace,,text,TRUE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,contributor,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+citation,contributorType,contributor,text,FALSE,FALSE,12,eml.xml,parcial,"Varios roles van al mismo tipo (curator y processor → Data Curator; user, publisher, distributor, programmer y associatedParty sin rol → Related Person): el rol original no vuelve. Project Member → project/personnel (sin rol).",dataset/associatedParty/role | dataset/project/personnel/role
+citation,contributorName,contributor,text,FALSE,FALSE,12,eml.xml,con regla,→ associatedParty o project/personnel según el tipo.,dataset/associatedParty/individualName/surName | dataset/associatedParty/organizationName | dataset/project/personnel/individualName/surName
+citation,grantNumber,,none,TRUE,FALSE,0,no,contenedor,,
+citation,grantNumberAgency,grantNumber,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,grantNumberValue,grantNumber,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,distributor,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+citation,distributorName,distributor,text,FALSE,FALSE,2,eml.xml,parcial,→ metadataProvider; los que tenían el rol metadataProvider en associatedParty o personnel no se distinguen.,dataset/metadataProvider/individualName/givenName | dataset/metadataProvider/individualName/surName | dataset/metadataProvider/organizationName | dataset/associatedParty/individualName/givenName | dataset/associatedParty/individualName/surName | dataset/associatedParty/organizationName | dataset/associatedParty/role | dataset/project/personnel/individualName/givenName | dataset/project/personnel/individualName/surName | dataset/project/personnel/role
+citation,distributorAffiliation,distributor,text,FALSE,FALSE,2,eml.xml,con regla,→ organizationName del metadataProvider.,
+citation,distributorAbbreviation,distributor,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,distributorURL,distributor,url,FALSE,FALSE,0,eml.xml,no aplica,Sin fuente: nada que exportar.,
+citation,distributorLogoURL,distributor,url,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,distributionDate,,date,FALSE,FALSE,2,no,regenerado por el IPT,El IPT escribe pubDate al publicar.,dataset/pubDate
+citation,depositor,,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,dateOfDeposit,,date,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,timePeriodCovered,,none,TRUE,FALSE,0,no,contenedor,,
+citation,timePeriodCoveredStart,timePeriodCovered,date,FALSE,FALSE,0,no,no aplica,Duplicado: la exportación usa biologicalMetadata/temporalCoverage.,
+citation,timePeriodCoveredEnd,timePeriodCovered,date,FALSE,FALSE,0,no,no aplica,Duplicado: la exportación usa biologicalMetadata/temporalCoverage.,
+citation,dateOfCollection,,none,TRUE,FALSE,0,no,contenedor,,
+citation,dateOfCollectionStart,dateOfCollection,date,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,dateOfCollectionEnd,dateOfCollection,date,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,kindOfData,,text,TRUE,FALSE,0,no,no aplica,Duplicado: la exportación usa biologicalMetadata/coreType.,
+citation,series,,none,TRUE,FALSE,0,no,contenedor,,
+citation,seriesName,series,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,seriesInformation,series,textbox,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,software,,none,TRUE,FALSE,0,no,contenedor,,
+citation,softwareName,software,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,softwareVersion,software,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,relatedMaterial,,textbox,TRUE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,relatedDatasets,,textbox,TRUE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,otherReferences,,text,TRUE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,dataSources,,textbox,TRUE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,originOfSources,,textbox,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,characteristicOfSources,,textbox,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+citation,accessToSources,,textbox,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+geospatial,geographicCoverageDescription,,textbox,FALSE,FALSE,2,eml.xml,directo,→ geographicCoverage/geographicDescription.,dataset/coverage/geographicCoverage/geographicDescription
+geospatial,geographicCoverage,,none,TRUE,FALSE,0,no,contenedor,,
+geospatial,country,geographicCoverage,text,FALSE,FALSE,0,no,no aplica,EML no tiene país; la exportación usa geographicCoverageDescription.,
+geospatial,state,geographicCoverage,text,FALSE,FALSE,0,no,no aplica,Derivado de geographicDescription; la exportación usa geographicCoverageDescription.,
+geospatial,city,geographicCoverage,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+geospatial,otherGeographicCoverage,geographicCoverage,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+geospatial,geographicUnit,,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+geospatial,geographicBoundingBox,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+geospatial,westLongitude,geographicBoundingBox,text,FALSE,FALSE,2,eml.xml,directo,"Se exportan los valores corregidos, si se corrigen.",dataset/coverage/geographicCoverage/boundingCoordinates/westBoundingCoordinate
+geospatial,eastLongitude,geographicBoundingBox,text,FALSE,FALSE,2,eml.xml,directo,"Se exportan los valores corregidos, si se corrigen.",dataset/coverage/geographicCoverage/boundingCoordinates/eastBoundingCoordinate
+geospatial,northLatitude,geographicBoundingBox,text,FALSE,FALSE,2,eml.xml,directo,"Se exportan los valores corregidos, si se corrigen.",dataset/coverage/geographicCoverage/boundingCoordinates/northBoundingCoordinate
+geospatial,southLatitude,geographicBoundingBox,text,FALSE,FALSE,2,eml.xml,directo,"Se exportan los valores corregidos, si se corrigen.",dataset/coverage/geographicCoverage/boundingCoordinates/southBoundingCoordinate
+geospatial,altitudeRange,,none,FALSE,FALSE,0,no,contenedor,,
+geospatial,minimumAltitude,altitudeRange,int,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+geospatial,maximumAltitude,altitudeRange,int,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+geospatial,wkt,,textbox,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+biologicalMetadata,emlShortName,,text,FALSE,FALSE,2,informe,directo,"Nombre corto del recurso en el IPT (carpeta y URL), no un elemento del EML.",
+biologicalMetadata,coreType,,text,FALSE,FALSE,2,informe,con regla,Valor del vocabulario → tipo del recurso en el IPT y palabra clave del vocabulario GBIF.,
+biologicalMetadata,subtype,,text,FALSE,FALSE,2,informe,con regla,Valor del vocabulario → subtipo del recurso y palabra clave GBIF.,
+biologicalMetadata,purpose,,textbox,FALSE,FALSE,1,eml.xml,con regla,"→ dataset/purpose. <p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/purpose/para | dataset/purpose
+biologicalMetadata,introduction,,textbox,FALSE,FALSE,1,eml.xml,con regla,"→ dataset/introduction (EML 2.2.0). <p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/introduction/para
+biologicalMetadata,gettingStarted,,textbox,FALSE,FALSE,0,eml.xml,con regla,"→ dataset/gettingStarted (EML 2.2.0). <p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/gettingStarted/para | dataset/gettingStarted
+biologicalMetadata,taxonomicCoverageDescription,,textbox,TRUE,FALSE,2,eml.xml,parcial,"Con varias coberturas taxonómicas (53 últimas versiones de la copia nueva), Dataverse no guarda qué taxones van con qué descripción.",dataset/coverage/taxonomicCoverage/generalTaxonomicCoverage
+biologicalMetadata,taxonomicClassification,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+biologicalMetadata,taxonRankName,taxonomicClassification,text,FALSE,FALSE,51,eml.xml,con regla,Valor del vocabulario normalizado (familia → family); no se recupera la grafía original.,dataset/coverage/taxonomicCoverage/taxonomicClassification/taxonRankName
+biologicalMetadata,taxonRankValue,taxonomicClassification,text,FALSE,FALSE,51,eml.xml,directo,,dataset/coverage/taxonomicCoverage/taxonomicClassification/taxonRankValue
+biologicalMetadata,commonName,taxonomicClassification,text,FALSE,FALSE,24,eml.xml,directo,,dataset/coverage/taxonomicCoverage/taxonomicClassification/commonName
+biologicalMetadata,taxonId,taxonomicClassification,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+biologicalMetadata,temporalCoverage,,none,TRUE,FALSE,1,eml.xml,contenedor,,
+biologicalMetadata,temporalCoverageType,temporalCoverage,text,FALSE,FALSE,1,eml.xml,con regla,"Decide el elemento: singleDateTime, rangeOfDates o gbif/formationPeriod.",
+biologicalMetadata,simpleCalendarDate,temporalCoverage,date,FALSE,FALSE,0,eml.xml,directo,Pendiente de saber si Dataverse acepta fechas de solo año.,dataset/coverage/temporalCoverage/singleDateTime/calendarDate
+biologicalMetadata,initialCalendarDate,temporalCoverage,date,FALSE,FALSE,1,eml.xml,directo,Pendiente de saber si Dataverse acepta fechas de solo año.,dataset/coverage/temporalCoverage/rangeOfDates/beginDate/calendarDate
+biologicalMetadata,finalCalendarDate,temporalCoverage,date,FALSE,FALSE,1,eml.xml,directo,Pendiente de saber si Dataverse acepta fechas de solo año.,dataset/coverage/temporalCoverage/rangeOfDates/endDate/calendarDate
+biologicalMetadata,formationPeriod,temporalCoverage,textbox,FALSE,FALSE,0,eml.xml,directo,→ gbif/formationPeriod.,additionalMetadata/metadata/gbif/formationPeriod
+biologicalMetadata,emlMethod,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+biologicalMetadata,emlMethodStudyArea,emlMethod,textbox,FALSE,FALSE,2,eml.xml,con regla,"<p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/methods/sampling/studyExtent/description/para
+biologicalMetadata,emlMethodSampling,emlMethod,textbox,FALSE,FALSE,2,eml.xml,con regla,"<p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/methods/sampling/samplingDescription/para
+biologicalMetadata,emlMethodQualityControl,emlMethod,textbox,FALSE,FALSE,0,eml.xml,con regla,"<p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/methods/qualityControl/description/para
+biologicalMetadata,emlMethodStep,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+biologicalMetadata,emlMethodStepNumber,emlMethodStep,int,FALSE,FALSE,5,eml.xml,con regla,Da el orden de los methodStep.,
+biologicalMetadata,emlMethodStepDescription,emlMethodStep,textbox,FALSE,FALSE,5,eml.xml,con regla,"<p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/methods/methodStep/description/para
+biologicalMetadata,specimenPreservationMethod,,textbox,TRUE,FALSE,1,eml.xml,con regla,Valor del vocabulario → código GBIF por la columna identifier.,additionalMetadata/metadata/gbif/specimenPreservationMethod
+biologicalMetadata,collectionData,,none,TRUE,FALSE,1,eml.xml,contenedor,,
+biologicalMetadata,collectionName,collectionData,text,FALSE,FALSE,2,eml.xml,con regla,Se exporta el valor normalizado (mapping/collections.csv).,additionalMetadata/metadata/gbif/collection/collectionName
+biologicalMetadata,parentCollectionIdentifier,collectionData,text,FALSE,FALSE,2,eml.xml,directo,,additionalMetadata/metadata/gbif/collection/parentCollectionIdentifier
+biologicalMetadata,collectionIdentifier,collectionData,text,TRUE,FALSE,2,eml.xml,con regla,Se exporta el valor normalizado.,additionalMetadata/metadata/gbif/collection/collectionIdentifier
+biologicalMetadata,collectionCode,collectionData,text,FALSE,FALSE,0,eml.xml,con regla,Se exporta el valor normalizado.,additionalMetadata/metadata/gbif/collection/collectionIdentifier
+biologicalMetadata,biologicalBiases,,textbox,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+externalReferences,externalReference,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+externalReferences,externalReferenceType,externalReference,text,FALSE,FALSE,9,eml.xml,con regla,«This dataset references» → una gbif/bibliography/citation; las copias no se exportan.,additionalMetadata/metadata/gbif/bibliography/citation
+externalReferences,citationText,externalReference,textbox,FALSE,FALSE,8,eml.xml,con regla,→ texto de gbif/bibliography/citation.,additionalMetadata/metadata/gbif/bibliography/citation
+externalReferences,externalReferenceURL,externalReference,url,FALSE,FALSE,2,eml.xml,con regla,→ @identifier de la cita bibliográfica.,additionalMetadata/metadata/gbif/bibliography/citation/@identifier
+externalReferences,externalReferenceDOI,externalReference,text,FALSE,FALSE,5,eml.xml,con regla,Bibliografía: → @identifier como https://doi.org/<DOI>; copias: no se exportan.,additionalMetadata/metadata/gbif/bibliography/citation/@identifier
+externalReferences,externalReferenceOtherId,externalReference,text,FALSE,FALSE,4,eml.xml,no aplica,Sin fuente: nada que exportar.,additionalMetadata/metadata/gbif/bibliography/citation/@identifier
+externalReferences,externalReferenceNote,externalReference,textbox,FALSE,FALSE,2,no,no aplica,Sin fuente: nada que exportar.,
+externalReferences,externalEncoding,externalReference,text,FALSE,FALSE,0,no,regenerado por el IPT,El IPT escribe physical/* al publicar.,
+externalReferences,externalFileFormat,externalReference,text,FALSE,FALSE,0,no,regenerado por el IPT,El IPT escribe physical/* al publicar.,
+externalReferences,externalFileFormatVersion,externalReference,text,FALSE,FALSE,0,no,regenerado por el IPT,El IPT escribe physical/* al publicar.,
+institutional,project,,none,TRUE,FALSE,2,eml.xml,contenedor,,
+institutional,projectName,project,text,FALSE,FALSE,2,eml.xml,directo,→ project/title.,dataset/project/title
+institutional,projectShortName,project,text,FALSE,FALSE,2,no,no aplica,EML no tiene nombre corto del proyecto.,
+institutional,projectID,project,text,FALSE,FALSE,4,eml.xml,directo,→ project/@id.,dataset/project/@id
+institutional,projectDescription,project,textbox,FALSE,FALSE,2,eml.xml,con regla,"→ project/abstract. <p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/project/abstract/para
+institutional,projectDesignDescription,project,textbox,FALSE,FALSE,1,eml.xml,con regla,"→ project/designDescription/description. <p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/project/designDescription/description/para
+institutional,projectStudyArea,project,textbox,FALSE,FALSE,2,eml.xml,directo,→ project/studyAreaDescription/descriptor/descriptorValue.,dataset/project/studyAreaDescription/descriptor/descriptorValue
+institutional,projectFunding,project,textbox,FALSE,FALSE,4,eml.xml,con regla,→ project/funding. El award de EML 2.2.0 se reconstruye leyendo las etiquetas fijas («Financiador: …; Número: …»). project/relatedProject no se reconstruye (propuesta del 05/11/2026).,dataset/project/funding/para | dataset/project/award/funderName | dataset/project/award/funderIdentifier | dataset/project/award/awardNumber | dataset/project/award/title | dataset/project/award/awardUrl
+institutional,contractor,,none,TRUE,FALSE,1,no,contenedor,,
+institutional,contractCode,contractor,text,FALSE,FALSE,1,no,no aplica,"Derivado del texto de financiación, que sigue entero en projectFunding.",dataset/project/funding/para
+institutional,contractorName,contractor,text,FALSE,FALSE,1,no,no aplica,El cargo sigue en positionName del EML; contractor no se exporta.,dataset/associatedParty/positionName | dataset/contact/positionName | dataset/creator/positionName | dataset/metadataProvider/positionName
+institutional,access,,none,FALSE,FALSE,2,eml.xml,contenedor,,
+institutional,accessType,access,text,FALSE,FALSE,2,eml.xml,con regla,→ dataset/intellectualRights: el texto de la categoría (con la licencia CC BY-NC 4.0 para el acceso abierto).,dataset/intellectualRights/para
+institutional,restrictionJustification,access,text,FALSE,FALSE,1,eml.xml,no aplica,EML no tiene justificación de la restricción.,
+institutional,localCommunityParticipation,access,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+institutional,altered,access,text,FALSE,FALSE,0,no,no aplica,Sin fuente: nada que exportar.,
+institutional,restrictedUntil,access,date,FALSE,FALSE,1,eml.xml,no aplica,Fuera del EML: el IPT no tiene fecha de fin de restricción.,
+institutional,acknowledgement,,textbox,FALSE,FALSE,1,eml.xml,con regla,"→ dataset/acknowledgements (EML 2.2.0). <p> → <para>, <em> → <emphasis>, <a> → <ulink>.",dataset/acknowledgements/para

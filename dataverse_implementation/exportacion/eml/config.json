@@ -1,0 +1,8 @@
+{
+  "formatName": "eml",
+  "displayName": "EML (perfil GBIF)",
+  "displayName_es": "EML (perfil GBIF)",
+  "mediaType": "application/xml",
+  "harvestable": false,
+  "availableToUsers": true
+}
