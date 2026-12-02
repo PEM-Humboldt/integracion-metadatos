@@ -1,0 +1,9 @@
+# Archivos que el exporter-transformer escribe en la carpeta del exportador cuando se monta en Dataverse
+pre_transformer.json
+js/
+# Python
+__pycache__/
+# Entorno virtual propio del módulo (ver «Preparación» en README.md)
+.venv/
+# El .gitignore de la raíz del repositorio excluye *.csv; los CSV de este módulo (mapa, comparaciones, variables) sí van al repositorio
+!*.csv

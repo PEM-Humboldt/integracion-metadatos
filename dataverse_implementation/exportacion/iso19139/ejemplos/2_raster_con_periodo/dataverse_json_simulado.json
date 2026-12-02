@@ -1,0 +1,648 @@
+{
+ "id": 1002,
+ "identifier": "FK2/EJEMPLO2",
+ "persistentUrl": "https://doi.org/10.5072/FK2/EJEMPLO2",
+ "protocol": "doi",
+ "authority": "10.5072",
+ "separator": "/",
+ "publisher": "Catálogo de Datos de la I2D",
+ "publicationDate": "2027-01-15",
+ "storageIdentifier": "file://10.5072/FK2/EJEMPLO2",
+ "metadataLanguage": "es",
+ "datasetVersion": {
+  "id": 2002,
+  "datasetId": 1002,
+  "datasetPersistentId": "doi:10.5072/FK2/EJEMPLO2",
+  "versionNumber": 1,
+  "versionMinorNumber": 0,
+  "versionState": "RELEASED",
+  "lastUpdateTime": "2027-01-15T10:00:00Z",
+  "releaseTime": "2027-01-15T10:00:00Z",
+  "createTime": "2027-01-10T09:00:00Z",
+  "license": {
+   "name": "CC BY NC 4.0 - Libre a nivel interno y externo",
+   "uri": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "metadataBlocks": {
+   "citation": {
+    "displayName": "citation",
+    "name": "citation",
+    "fields": [
+     {
+      "typeName": "title",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "Ecosistemas de los Andes Colombianos para el año 1985, escala 1:250.000"
+     },
+     {
+      "typeName": "dsDescription",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "dsDescriptionValue": {
+         "typeName": "dsDescriptionValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Mapa de Ecosistemas de los Andes Colombianos del año 1985, escala 1:250.000. Proyecto desarrollado en el proyecto \"Conservación y Uso Sostenible de los Andes Colombianos\", desarrollado por el Instituto de Investigación de Recursos Biológicos Alexander von Humboldt y financiado por el Fondo Ambiental Global (GEF), el Banco Mundial (WB) y la Embajada Real de los Países Bajos.</p>"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "subject",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Earth and Environmental Sciences"
+      ]
+     },
+     {
+      "typeName": "keyword",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Colombia"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sur America"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Andes"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "1985"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Temporal"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Ecosistemas"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Biodiversidad"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "DTM"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Downloadable Data"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "notesText",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>credit: Copyright © IAvH 2006. Ecosistemas de los Andes Colombianos del año 1985, escala 1:250.000. Proyecto Conservación y uso sostenible de la biodiversidad en los Andes colombianos. Bogotá, D. C., Colombia.<br>supplementalInformation: Contiene las unidades ecosistémicas que se reconocen a la escala de análisis, de acuerdo con la metodología desarrollada con base en el conocimiento actual de la región. El ecosistema se entiende como una unidad funcional relativamente homogénea de organismos que obran recíprocamente, de procesos ecológicos y de elementos geofísicos tales como suelo, clima y régimen del agua.</p>"
+     },
+     {
+      "typeName": "language",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Spanish, Castilian"
+      ]
+     },
+     {
+      "typeName": "author",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "authorIdentifierScheme": {
+         "typeName": "authorIdentifierScheme",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "ROR"
+        },
+        "authorIdentifier": {
+         "typeName": "authorIdentifier",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://ror.org/026dk4f10"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "datasetContact",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mengano Fernández - Zutanita Martínez"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example3@providor.example"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Perencejo López"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "i2d@humboldt.org.co"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example3@providor.example"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "producer",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "producerAbbreviation": {
+         "typeName": "producerAbbreviation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IAvH"
+        },
+        "producerURL": {
+         "typeName": "producerURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://www.humboldt.org.co"
+        },
+        "producerLogoURL": {
+         "typeName": "producerLogoURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-iavh.png"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "geospatial": {
+    "displayName": "geospatial",
+    "name": "geospatial",
+    "fields": [
+     {
+      "typeName": "geographicCoverage",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "country": {
+         "typeName": "country",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Colombia"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "geographicBoundingBox",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "westLongitude": {
+         "typeName": "westLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-78.588006"
+        },
+        "eastLongitude": {
+         "typeName": "eastLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-71.725987"
+        },
+        "northLatitude": {
+         "typeName": "northLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "11.214585"
+        },
+        "southLatitude": {
+         "typeName": "southLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "0.361423"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "geographic": {
+    "displayName": "geographic",
+    "name": "geographic",
+    "fields": [
+     {
+      "typeName": "spatialRepresentationType",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "grid"
+      ]
+     },
+     {
+      "typeName": "topicCategory",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "elevation",
+       "imageryBaseMapsEarthCover"
+      ]
+     },
+     {
+      "typeName": "presentationForm",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "mapDigital"
+      ]
+     },
+     {
+      "typeName": "geogPurpose",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Servir como base para la incorporación de nueva información con el fin de lograr una mayor comprensión y utilización de los ecosistemas (y por ende de la biodiversidad) en esta región del país.</p>"
+     },
+     {
+      "typeName": "geogDatasetStatus",
+      "multiple": false,
+      "typeClass": "controlledVocabulary",
+      "value": "completed"
+     },
+     {
+      "typeName": "maintenanceAndUpdateFrequency",
+      "multiple": false,
+      "typeClass": "controlledVocabulary",
+      "value": "notPlanned"
+     },
+     {
+      "typeName": "geogDateRange",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "geogStartDate": {
+         "typeName": "geogStartDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2006-01-01"
+        },
+        "geogEndDate": {
+         "typeName": "geogEndDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2006-01-01"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "geogSoftware",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "geogSoftwareName": {
+         "typeName": "geogSoftwareName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Version"
+        },
+        "geogSoftwareVersion": {
+         "typeName": "geogSoftwareVersion",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "6.2"
+        }
+       },
+       {
+        "geogSoftwareName": {
+         "typeName": "geogSoftwareName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Esri ArcGIS"
+        },
+        "geogSoftwareVersion": {
+         "typeName": "geogSoftwareVersion",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "10.2.0.3345"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "equivalentScale",
+      "multiple": true,
+      "typeClass": "primitive",
+      "value": [
+       "250000"
+      ]
+     },
+     {
+      "typeName": "resolutionDistance",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "resolutionDistanceValue": {
+         "typeName": "resolutionDistanceValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "32.355173"
+        },
+        "resolutionDistanceUnit": {
+         "typeName": "resolutionDistanceUnit",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "m"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "coverageDescription",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "coverageContentType": {
+         "typeName": "coverageContentType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "thematicClassification"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "gridSpatialRepresentation",
+      "multiple": false,
+      "typeClass": "compound",
+      "value": {
+       "numberOfDimensions": {
+        "typeName": "numberOfDimensions",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "2"
+       },
+       "cellGeometry": {
+        "typeName": "cellGeometry",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "area"
+       },
+       "transformationParameterAvailability": {
+        "typeName": "transformationParameterAvailability",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "TRUE"
+       }
+      }
+     },
+     {
+      "typeName": "lineage",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Linaje:<br>La información base con la cual fue elaborado este conjunto de datos proviene de las siguientes entidades: Departamento Administrativo Nacional de Estadística (DANE), Enviromental Systems Research Institute (ESRI), Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAVH), Instituto Geográfico Agustín Codazzi (IGAC), National Imagery and Mapping Agency (NIMA), Releases Enhanced Shuttle Land Elevation Data (SRTM), Unidad Administrativa Especial del Sistema de Parques Nacionales Naturales (UAESPNN) Y United States Geological Survey (USGS).</p>"
+     },
+     {
+      "typeName": "illustration",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "illustrationFile": {
+         "typeName": "illustrationFile",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/api/records/0d09d4c5-b685-4a65-8e6d-847655cb41f9/attachments/Ecosistemas_Andes_1985.jpg"
+        },
+        "illustrationFormat": {
+         "typeName": "illustrationFormat",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "jpeg"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "referenceSystemIdentifier",
+      "multiple": true,
+      "typeClass": "primitive",
+      "value": [
+       "3116"
+      ]
+     },
+     {
+      "typeName": "distributionFormat",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Other"
+      ]
+     }
+    ]
+   },
+   "institutional": {
+    "displayName": "institutional",
+    "name": "institutional",
+    "fields": [
+     {
+      "typeName": "access",
+      "multiple": false,
+      "typeClass": "compound",
+      "value": {
+       "accessType": {
+        "typeName": "accessType",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "Fully open access (internal/external)"
+       }
+      }
+     }
+    ]
+   },
+   "externalReferences": {
+    "displayName": "externalReferences",
+    "name": "externalReferences",
+    "fields": [
+     {
+      "typeName": "externalReference",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/spa/catalog.search#/metadata/0d09d4c5-b685-4a65-8e6d-847655cb41f9"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>GeoNetwork I2D</p>"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "0d09d4c5-b685-4a65-8e6d-847655cb41f9"
+        },
+        "externalReferenceNote": {
+         "typeName": "externalReferenceNote",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Migrado desde GeoNetwork I2D</p>"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "files": []
+ }
+}

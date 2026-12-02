@@ -1,0 +1,1086 @@
+{
+ "id": 1004,
+ "identifier": "FK2/EJEMPLO4",
+ "persistentUrl": "https://doi.org/10.5072/FK2/EJEMPLO4",
+ "protocol": "doi",
+ "authority": "10.5072",
+ "separator": "/",
+ "publisher": "Catálogo de Datos de la I2D",
+ "publicationDate": "2027-01-15",
+ "storageIdentifier": "file://10.5072/FK2/EJEMPLO4",
+ "metadataLanguage": "es",
+ "datasetVersion": {
+  "id": 2004,
+  "datasetId": 1004,
+  "datasetPersistentId": "doi:10.5072/FK2/EJEMPLO4",
+  "versionNumber": 1,
+  "versionMinorNumber": 0,
+  "versionState": "RELEASED",
+  "lastUpdateTime": "2027-01-15T10:00:00Z",
+  "releaseTime": "2027-01-15T10:00:00Z",
+  "createTime": "2027-01-10T09:00:00Z",
+  "license": {
+   "name": "CC BY NC 4.0 - Libre a nivel interno y externo",
+   "uri": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "metadataBlocks": {
+   "citation": {
+    "displayName": "citation",
+    "name": "citation",
+    "fields": [
+     {
+      "typeName": "title",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "Servicio WMS y WFS de las zonas Arauca piedemonte, Arauca sabana, Casanare piedemonte y Casanare sabana con investigación en conservación, en el marco del proyecto oleoducto Bicentenario. Escala 1:25000. Año 2015."
+     },
+     {
+      "typeName": "alternativeTitle",
+      "multiple": true,
+      "typeClass": "primitive",
+      "value": [
+       "Servicio WMS de las zonas con investigación en conservación en el marco del proyecto oleoducto Bicentenario"
+      ]
+     },
+     {
+      "typeName": "dsDescription",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "dsDescriptionValue": {
+         "typeName": "dsDescriptionValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Esta información corresponde a coberturas de la tierra en las zonas Arauca piedemonte, Arauca sabana, Casanare piedemonte y Casanare sabana que pertenecen al proyecto investigación en conservación. Realizada a partir de imágenes Rapid eye con fecha 2010-01-13 y Spot con fecha (SPOT 5_ Multispectral_scene01 2009-01-27).  La escala de la capa es 1:25000, Los nombres de la coberturas corresponden a la leyenda Corine Land Cover adaptada a escala 1:25000.Este producto forma parte de los resultados del contrato No. 15-14-172-056PS.</p>"
+        },
+        "dsDescriptionDate": {
+         "typeName": "dsDescriptionDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2015-09-14"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "subject",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Earth and Environmental Sciences"
+      ]
+     },
+     {
+      "typeName": "keyword",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Herbazal inundable no arbolado"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pastos y herbazales"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Bosque fragmentado"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Herbazal denso de tierra firme"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Vegetación en recuperación alta"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Vegetación en recuperación baja"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Servicio"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pastos"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Vegetacion en recuperacion"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Arroz"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Bosque denso alto de tierra firme"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Bosque fragmentado alto"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Bosque fragmentado bajo"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Vegetacion secundaria alta"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Bosque fragmentado con vegetación secundaria alta"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IAVH"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Oleoducto bicentenario"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "WMS"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "OGC"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sur America"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Colombia"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Orinoquia"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Arauca"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Casanare"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tame"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sabanas"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Hato corozal"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tamara"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Nunchia"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pore"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "San luis de palenque"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Trinidad"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2015"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Temporal"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "language",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "English"
+      ]
+     },
+     {
+      "typeName": "distributionDate",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "2015-09-14"
+     },
+     {
+      "typeName": "author",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "authorIdentifierScheme": {
+         "typeName": "authorIdentifierScheme",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "ROR"
+        },
+        "authorIdentifier": {
+         "typeName": "authorIdentifier",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://ror.org/026dk4f10"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "datasetContact",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mariquita Herrera"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example6@providor.example"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Panchito Vargas"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example7@providor.example"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "i2d@humboldt.org.co"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "producer",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mariquita Herrera"
+        },
+        "producerAffiliation": {
+         "typeName": "producerAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "contributor",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Data Manager"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "geospatial": {
+    "displayName": "geospatial",
+    "name": "geospatial",
+    "fields": [
+     {
+      "typeName": "geographicCoverage",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "country": {
+         "typeName": "country",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Colombia"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "geographicBoundingBox",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "westLongitude": {
+         "typeName": "westLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-79.10275459894163"
+        },
+        "eastLongitude": {
+         "typeName": "eastLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-66.62228584894135"
+        },
+        "northLatitude": {
+         "typeName": "northLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "12.711501710231719"
+        },
+        "southLatitude": {
+         "typeName": "southLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-4.229851974897145"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "geographic": {
+    "displayName": "geographic",
+    "name": "geographic",
+    "fields": [
+     {
+      "typeName": "presentationForm",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "mapDigital"
+      ]
+     },
+     {
+      "typeName": "geogPurpose",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Disponer información relacionada con cobertura de la tierra en zonas en las cuales se esta realizando investigación en conservación, dentro del desarrollo del proyecto oleoducto Bicentenario.</p>"
+     },
+     {
+      "typeName": "geographicQualityControl",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Se efectuaron pruebas de rendimiento de la capa contenida en el servicio.</p>"
+     },
+     {
+      "typeName": "lineage",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Linaje:<br>En las zonas Arauca piedemonte, Arauca sabana, Casanare piedemonte se usaron imágenes RapidEye obtenidas por el Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.</p><p>En la zona Casanare sabana se utilizaron imágenes Spot obtenidas por el instituto de Investigación de Recursos Biológicos Alexander von Humboldt.</p>"
+     },
+     {
+      "typeName": "illustration",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "illustrationFile": {
+         "typeName": "illustrationFile",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/api/records/008150a7-4ee9-488a-9ac0-354d678b4b8e/attachments/Captura_oleoducto.PNG"
+        },
+        "illustrationFormat": {
+         "typeName": "illustrationFormat",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "png"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "geogOnlineService",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "OGC:WMS",
+       "OGC:WFS"
+      ]
+     }
+    ]
+   },
+   "institutional": {
+    "displayName": "institutional",
+    "name": "institutional",
+    "fields": [
+     {
+      "typeName": "access",
+      "multiple": false,
+      "typeClass": "compound",
+      "value": {
+       "accessType": {
+        "typeName": "accessType",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "Fully open access (internal/external)"
+       }
+      }
+     }
+    ]
+   },
+   "externalReferences": {
+    "displayName": "externalReferences",
+    "name": "externalReferences",
+    "fields": [
+     {
+      "typeName": "externalReference",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/spa/catalog.search#/metadata/008150a7-4ee9-488a-9ac0-354d678b4b8e"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>GeoNetwork I2D</p>"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "008150a7-4ee9-488a-9ac0-354d678b4b8e"
+        },
+        "externalReferenceNote": {
+         "typeName": "externalReferenceNote",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Migrado desde GeoNetwork I2D</p>"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "http://i2d.humboldt.org.co/visor-I2D/?capa=coberturabosque"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>oleoducto</p>"
+        },
+        "externalReferenceNote": {
+         "typeName": "externalReferenceNote",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>oleoducto</p>"
+        },
+        "externalFileFormat": {
+         "typeName": "externalFileFormat",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "WWW:LINK-1.0-http--link"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "http://geoservicios.humboldt.org.co/geoserver/Proyecto_oleoducto_bicentenario/wms?"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>coberturas_bo_2009_2010</p>"
+        },
+        "externalReferenceNote": {
+         "typeName": "externalReferenceNote",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>coberturas_bo_2009_2010</p>"
+        },
+        "externalFileFormat": {
+         "typeName": "externalFileFormat",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "OGC:WMS"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "http://geoservicios.humboldt.org.co/geoserver/Proyecto_oleoducto_bicentenario/wfs?"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>coberturas_bo_2009_2010</p>"
+        },
+        "externalReferenceNote": {
+         "typeName": "externalReferenceNote",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>coberturas_bo_2009_2010</p>"
+        },
+        "externalFileFormat": {
+         "typeName": "externalFileFormat",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "OGC:WFS"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Related dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/spa/catalog.search#/metadata/8427e430-8c3e-418b-adb0-aaacf6e6ffd1"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Investigación en Conservación, Arauca, Piedemonte. ESCALA 1:25.000. AÑO 2015.</p>"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "8427e430-8c3e-418b-adb0-aaacf6e6ffd1"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Related dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/spa/catalog.search#/metadata/c54b010a-590d-4971-bacc-ec9262782e99"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>INVESTIGACION EN CONSERVACION ARAUCA SABANA. ESCALA 1:25000. AÑO 2015.</p>"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "c54b010a-590d-4971-bacc-ec9262782e99"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Related dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/spa/catalog.search#/metadata/c70c15a9-9a72-4d14-8648-a0953daffeda"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>INVESTIGACION EN CONSERVACION CASANARE PIEDEMONTE. ESCALA 1:25.000. AÑO 2015.</p>"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "c70c15a9-9a72-4d14-8648-a0953daffeda"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Related dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/spa/catalog.search#/metadata/0369604d-5b4e-4487-b16f-e0ea0ca869b0"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>INVESTIGACION EN CONSERVACION CASANARE SABANA. ESCALA 1:25000. AÑO 2015.</p>"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "0369604d-5b4e-4487-b16f-e0ea0ca869b0"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "files": []
+ }
+}
