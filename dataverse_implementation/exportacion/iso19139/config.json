@@ -1,0 +1,8 @@
+{
+  "formatName": "iso19139",
+  "displayName": "ISO 19139",
+  "displayName_es": "ISO 19139",
+  "mediaType": "application/xml",
+  "harvestable": true,
+  "availableToUsers": true
+}

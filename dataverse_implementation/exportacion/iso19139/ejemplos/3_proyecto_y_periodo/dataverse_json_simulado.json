@@ -1,0 +1,851 @@
+{
+ "id": 1003,
+ "identifier": "FK2/EJEMPLO3",
+ "persistentUrl": "https://doi.org/10.5072/FK2/EJEMPLO3",
+ "protocol": "doi",
+ "authority": "10.5072",
+ "separator": "/",
+ "publisher": "Catálogo de Datos de la I2D",
+ "publicationDate": "2027-01-15",
+ "storageIdentifier": "file://10.5072/FK2/EJEMPLO3",
+ "metadataLanguage": "es",
+ "datasetVersion": {
+  "id": 2003,
+  "datasetId": 1003,
+  "datasetPersistentId": "doi:10.5072/FK2/EJEMPLO3",
+  "versionNumber": 1,
+  "versionMinorNumber": 0,
+  "versionState": "RELEASED",
+  "lastUpdateTime": "2027-01-15T10:00:00Z",
+  "releaseTime": "2027-01-15T10:00:00Z",
+  "createTime": "2027-01-10T09:00:00Z",
+  "license": {
+   "name": "CC BY NC 4.0 - Libre a nivel interno y externo",
+   "uri": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "metadataBlocks": {
+   "citation": {
+    "displayName": "citation",
+    "name": "citation",
+    "fields": [
+     {
+      "typeName": "title",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "Regulación térmica para el municipio de Envigado, Antioquia, Colombia (2013 & 2024) a partir de modelos Invest"
+     },
+     {
+      "typeName": "alternativeTitle",
+      "multiple": true,
+      "typeClass": "primitive",
+      "value": [
+       "Regulación térmica, Envigado, 2013 & 2024"
+      ]
+     },
+     {
+      "typeName": "alternativeURL",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/api/records/0be58ffb-092f-4d5d-8842-d7066a1c1411/attachments/urban_nature_supply_percapita_V2_ZVU.zip"
+     },
+     {
+      "typeName": "dsDescription",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "dsDescriptionValue": {
+         "typeName": "dsDescriptionValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>El modelo realiza estimaciones de temperatura a partir del albedo, la sombra proporcionada por el dosel vegetal (vegetación de más de 2 metros de altura) y la evapotranspiración. Por esta razón, las temperaturas obtenidas no deben interpretarse como temperaturas reales medidas, ni como datos de alta precisión, especialmente considerando que existen fuentes más confiables de información térmica.</p><p>La siguiente información es necesaria para correctamente interpretar el raster \"IndiceMitigacionCalor\" y el atributo de \"avg_cc\" (average cooling capacity o capacidad de enfriamiento media) del SHP \"Capacidad de enfriamiento\":</p><p>El modelo utiliza una temperatura de referencia, correspondiente a la temperatura rural, que representa la temperatura esperada del municipio en ausencia del efecto de isla de calor urbana. Para los años analizados, estos valores son: (vale la pena mencionar que el area rural naturalmente tiene temperaturas menores al estar con mayor altitud, pero esto es un error inevitable del modelo)</p><p>2013: 21,3 °C<br>2024: 20,3 °C</p><p>Adicionalmente, el modelo requiere la temperatura máxima urbana, definida como la temperatura máxima registrada en cualquier píxel con efecto de isla de calor:</p><p>2013: 33,9 °C<br>2024: 31,4 °C</p><p>A partir de estos valores, el efecto de isla de calor urbana se calcula como la diferencia entre la temperatura máxima urbana y la temperatura de referencia:</p><p>2013: 12,6 °C<br>2024: 11,1 °C</p><p>Con respecto a estos valores debe interpretarse el índice de mitigación de calor (HMI), donde:</p><p>1 = 100 % de mitigación,<br>0,5 = 50 % de mitigación,<br>0,2 = 20% de mitigación, lo que equivale a una reducción de la temperatura igual a la diferencia máxima indicada previamente (12,6 °C para 2013 o 11,1 °C para 2024).</p><p>Dado que el cálculo del efecto de isla de calor se basa en la temperatura máxima, incluso las coberturas construidas presentan algún valor del índice de mitigación.</p><p>Por lo tanto, para determinar si una cobertura enfría más que otra, es necesario analizar la diferencia en el valor del HMI entre ambas coberturas y convertir ese valor decimal (o porcentual) a su equivalente en grados Celsius, utilizando como referencia el valor máximo de la temperatura urbana correspondiente al año de análisis.<br>Ejemplo (año 2024):</p><p>Cobertura 1:<br>Índice de mitigación de calor (HMI) = 0,60<br>Esto equivale al 60 % del efecto máximo de isla de calor (11,1 °C), es decir:<br>0,60 × 11,1 °C = 6,66 °C</p><p>Cobertura 2:<br>Índice de mitigación de calor (HMI) = 0,42<br>Esto equivale al 42 % del efecto máximo de isla de calor (11,1 °C), es decir:<br>0,42 × 11,1 °C = 4,662 °C</p><p>Diferencia de mitigación térmica:<br>6,66 °C − 4,662 °C = 1,998 °C (aprox 2ºC)</p><p>En consecuencia, la Cobertura 1 enfría aproximadamente 2 °C más que la Cobertura 2 en 2024.</p><p>en el SHP CapacidadEnfriamiento los atributos son:<br>“avg_cc”: Valor promedio de capacidad de enfriamiento (sin unidades), la diferencia de CC y HMI (índice de mitigación de calor, es que el HMI tiene en cuanta un factor de enfriamiento adicional para parches verdes de mas de 2 ha).<br>“avg_tmp_v” – Valor promedio estimado de temperatura (°C).<br>“avg_tmp_an” – Anomalía promedio estimado de temperatura (°C). (valor calculado respecto a la temperatura de referencia)</p>"
+        },
+        "dsDescriptionDate": {
+         "typeName": "dsDescriptionDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2025-10-10"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "subject",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Earth and Environmental Sciences"
+      ]
+     },
+     {
+      "typeName": "keyword",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mitigación de calor"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Capacidad de enfriamiento"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Invest"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "areas verdes"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "regulación térmica"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "temperatura"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "isla de calor"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tema"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Colombia"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Antioquia"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Valle de Aburrá"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Envigado"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Área Metropolitana del Valle de Aburrá"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lugar"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2024"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Temporal"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2013"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Temporal"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "notesText",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>credit: Sánchez, Juanita; Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH); Municipio de Envigado. 2025. Acceso a la naturaleza para Envigado, Antioquia (2025). Contrato No. 25-25-103-168 PS, Bogotá, D.C., Colombia.<br>supplementalInformation: Este producto se genera en el marco del Convenio interadministrativo No 25-103, suscrito entre el Instituto Humboldt (NIT 820.000.142-2) y el municipio de Envigado (NIT 890.907.106-5). El procesamiento fue ejecutado por Juanita Sánchez mediante CONTRATO No. 25-25-103-168 PS.</p>"
+     },
+     {
+      "typeName": "language",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Spanish, Castilian"
+      ]
+     },
+     {
+      "typeName": "productionDate",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "2025-10-10"
+     },
+     {
+      "typeName": "author",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sánchez, Juanita"
+        }
+       },
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "authorIdentifierScheme": {
+         "typeName": "authorIdentifierScheme",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "ROR"
+        },
+        "authorIdentifier": {
+         "typeName": "authorIdentifier",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://ror.org/026dk4f10"
+        }
+       },
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Municipio de Envigado"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "datasetContact",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Juanita Sánchez"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example4@providor.example"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sutano Ortiz"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example5@providor.example"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "i2d@humboldt.org.co"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "producer",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Juanita Sánchez"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "contributor",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Data Manager"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "distributor",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "distributorName": {
+         "typeName": "distributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "distributorAbbreviation": {
+         "typeName": "distributorAbbreviation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IAvH"
+        },
+        "distributorLogoURL": {
+         "typeName": "distributorLogoURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-iavh.png"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "geospatial": {
+    "displayName": "geospatial",
+    "name": "geospatial",
+    "fields": [
+     {
+      "typeName": "geographicCoverage",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "country": {
+         "typeName": "country",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Colombia"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "geographicBoundingBox",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "westLongitude": {
+         "typeName": "westLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-75.616"
+        },
+        "eastLongitude": {
+         "typeName": "eastLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-75.4633"
+        },
+        "northLatitude": {
+         "typeName": "northLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "6.2125"
+        },
+        "southLatitude": {
+         "typeName": "southLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "6.0902"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "geographic": {
+    "displayName": "geographic",
+    "name": "geographic",
+    "fields": [
+     {
+      "typeName": "spatialRepresentationType",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "grid"
+      ]
+     },
+     {
+      "typeName": "topicCategory",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "geoscientificInformation",
+       "environment",
+       "climatologyMeteorologyAtmosphere"
+      ]
+     },
+     {
+      "typeName": "presentationForm",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "modelDigital"
+      ]
+     },
+     {
+      "typeName": "geogPurpose",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Mapear, Modelar y analizar los servicios ecosistémicos del municipio de Envigado con el fin de<br>promover mecanismos para la conservación y apropiación social de los ecosistemas, en el marco del contrato No. 25-25-103-168 PS, dentro del Convenio interadministrativo No 25-103, suscrito entre el Instituto Humboldt y el municipio de Envigado</p>"
+     },
+     {
+      "typeName": "geogDatasetStatus",
+      "multiple": false,
+      "typeClass": "controlledVocabulary",
+      "value": "completed"
+     },
+     {
+      "typeName": "maintenanceAndUpdateFrequency",
+      "multiple": false,
+      "typeClass": "controlledVocabulary",
+      "value": "notPlanned"
+     },
+     {
+      "typeName": "geogDateRange",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "geogStartDate": {
+         "typeName": "geogStartDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2013-01-01"
+        },
+        "geogEndDate": {
+         "typeName": "geogEndDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2024-12-31"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "geogSoftware",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "geogSoftwareName": {
+         "typeName": "geogSoftwareName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Procesado con InVEST"
+        },
+        "geogSoftwareVersion": {
+         "typeName": "geogSoftwareVersion",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "3.16.2"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "resolutionDistance",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "resolutionDistanceValue": {
+         "typeName": "resolutionDistanceValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "5"
+        },
+        "resolutionDistanceUnit": {
+         "typeName": "resolutionDistanceUnit",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "m"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "coverageDescription",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "coverageContentType": {
+         "typeName": "coverageContentType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "image"
+        },
+        "attributeDescription": {
+         "typeName": "attributeDescription",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Serie temporal de índices espectrales de vegetación derivados de Sentinel-2</p>"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "gridSpatialRepresentation",
+      "multiple": false,
+      "typeClass": "compound",
+      "value": {
+       "numberOfDimensions": {
+        "typeName": "numberOfDimensions",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "2"
+       },
+       "cellGeometry": {
+        "typeName": "cellGeometry",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "area"
+       },
+       "transformationParameterAvailability": {
+        "typeName": "transformationParameterAvailability",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "TRUE"
+       }
+      }
+     },
+     {
+      "typeName": "lineage",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Linaje:<br>Datos fuente:  Evapotranspiración Modis por Pentadas MODIS_061_MOD16A2; evapotranspiración Penman-Monteith-Leuning CAS_IGSNRR_PML_V2_v018; imágenes Sentinel-2 para el 2024 o imágenes Landsat 7 y 8 para 2013 (para calcular LAI, para a su vez calcular EVI para finalmente calcular el índice KC); altura de dosel global-pasture-watch_assets_gsvh-30m_v1_short-veg-height_m (para determinar sombra); albedo MODIS_061_MCD43A3; temperatura MODIS_061_MOD11A2 (para determinar temperatura de referencia y efecto de isla de calor); mapa de coberturas 2013 y coberturas 2025 (esta fue la que se uso para el modelo 2024, y se usaron las coberturas agrupadas) proporcionados por el municipio. Procesamiento: (1) procesar todas las fuentes de información en las unidades y variables necesarias para el modelo, (2) ejecución del modelo Urban Cooling de InVEST 3.16.2 Workbench, ArcGIS Pro 3.2.2, Google Earth Engine. Control de calidad: inspección visual.</p>"
+     },
+     {
+      "typeName": "illustration",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "illustrationFile": {
+         "typeName": "illustrationFile",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/api/records/0be58ffb-092f-4d5d-8842-d7066a1c1411/attachments/HMI24_Envigado_C.jpg"
+        },
+        "illustrationFormat": {
+         "typeName": "illustrationFormat",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "jpeg"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "referenceSystemIdentifier",
+      "multiple": true,
+      "typeClass": "primitive",
+      "value": [
+       "9377"
+      ]
+     },
+     {
+      "typeName": "distributionFormat",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Geotiff (tif)"
+      ]
+     }
+    ]
+   },
+   "institutional": {
+    "displayName": "institutional",
+    "name": "institutional",
+    "fields": [
+     {
+      "typeName": "access",
+      "multiple": false,
+      "typeClass": "compound",
+      "value": {
+       "accessType": {
+        "typeName": "accessType",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "Fully open access (internal/external)"
+       }
+      }
+     },
+     {
+      "typeName": "project",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "projectShortName": {
+         "typeName": "projectShortName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "MUNICIPIO-ENVIGADO"
+        },
+        "projectID": {
+         "typeName": "projectID",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "25-103"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "contractor",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "contractCode": {
+         "typeName": "contractCode",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "25-25-103-168PS"
+        },
+        "contractorName": {
+         "typeName": "contractorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Juanita Sánchez"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "externalReferences": {
+    "displayName": "externalReferences",
+    "name": "externalReferences",
+    "fields": [
+     {
+      "typeName": "externalReference",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/spa/catalog.search#/metadata/0be58ffb-092f-4d5d-8842-d7066a1c1411"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>GeoNetwork I2D</p>"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "0be58ffb-092f-4d5d-8842-d7066a1c1411"
+        },
+        "externalReferenceNote": {
+         "typeName": "externalReferenceNote",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Migrado desde GeoNetwork I2D</p>"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://geonetwork.humboldt.org.co/geonetwork/srv/api/records/0be58ffb-092f-4d5d-8842-d7066a1c1411/attachments/urban_nature_supply_percapita_V2_ZVU.zip"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>geonetwork.humboldt.org.co</p>"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "files": []
+ }
+}

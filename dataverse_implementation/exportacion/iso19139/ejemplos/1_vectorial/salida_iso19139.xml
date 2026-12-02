@@ -1,0 +1,498 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gmd:MD_Metadata xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:gml="http://www.opengis.net/gml" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.isotc211.org/2005/gmd http://schemas.opengis.net/iso/19139/20060504/gmd/gmd.xsd">
+  <gmd:fileIdentifier>
+    <gco:CharacterString>doi:10.5072/FK2/EJEMPLO1</gco:CharacterString>
+  </gmd:fileIdentifier>
+  <gmd:language>
+    <gmd:LanguageCode codeList="http://www.loc.gov/standards/iso639-2/" codeListValue="spa" codeSpace="ISO639-2">spa</gmd:LanguageCode>
+  </gmd:language>
+  <gmd:characterSet>
+    <gmd:MD_CharacterSetCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_CharacterSetCode" codeListValue="utf8">utf8</gmd:MD_CharacterSetCode>
+  </gmd:characterSet>
+  <gmd:hierarchyLevel>
+    <gmd:MD_ScopeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset">dataset</gmd:MD_ScopeCode>
+  </gmd:hierarchyLevel>
+  <gmd:contact>
+    <gmd:CI_ResponsibleParty>
+      <gmd:organisationName>
+        <gco:CharacterString>Pepito Pérez</gco:CharacterString>
+      </gmd:organisationName>
+      <gmd:contactInfo>
+        <gmd:CI_Contact>
+          <gmd:address>
+            <gmd:CI_Address>
+              <gmd:electronicMailAddress>
+                <gco:CharacterString>example1@providor.example</gco:CharacterString>
+              </gmd:electronicMailAddress>
+            </gmd:CI_Address>
+          </gmd:address>
+        </gmd:CI_Contact>
+      </gmd:contactInfo>
+      <gmd:role>
+        <gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="pointOfContact">pointOfContact</gmd:CI_RoleCode>
+      </gmd:role>
+    </gmd:CI_ResponsibleParty>
+  </gmd:contact>
+  <gmd:dateStamp>
+    <gco:DateTime>2027-01-15T10:00:00</gco:DateTime>
+  </gmd:dateStamp>
+  <gmd:metadataStandardName>
+    <gco:CharacterString>ISO 19115:2003/19139</gco:CharacterString>
+  </gmd:metadataStandardName>
+  <gmd:metadataStandardVersion>
+    <gco:CharacterString>1.0</gco:CharacterString>
+  </gmd:metadataStandardVersion>
+  <gmd:dataSetURI>
+    <gco:CharacterString>https://doi.org/10.5072/FK2/EJEMPLO1</gco:CharacterString>
+  </gmd:dataSetURI>
+  <gmd:spatialRepresentationInfo>
+    <gmd:MD_VectorSpatialRepresentation>
+      <gmd:topologyLevel>
+        <gmd:MD_TopologyLevelCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_TopologyLevelCode" codeListValue="geometryOnly">geometryOnly</gmd:MD_TopologyLevelCode>
+      </gmd:topologyLevel>
+      <gmd:geometricObjects>
+        <gmd:MD_GeometricObjects>
+          <gmd:geometricObjectType>
+            <gmd:MD_GeometricObjectTypeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_GeometricObjectTypeCode" codeListValue="point">point</gmd:MD_GeometricObjectTypeCode>
+          </gmd:geometricObjectType>
+          <gmd:geometricObjectCount>
+            <gco:Integer>467</gco:Integer>
+          </gmd:geometricObjectCount>
+        </gmd:MD_GeometricObjects>
+      </gmd:geometricObjects>
+      <gmd:geometricObjects>
+        <gmd:MD_GeometricObjects>
+          <gmd:geometricObjectType>
+            <gmd:MD_GeometricObjectTypeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_GeometricObjectTypeCode" codeListValue="point">point</gmd:MD_GeometricObjectTypeCode>
+          </gmd:geometricObjectType>
+          <gmd:geometricObjectCount>
+            <gco:Integer>467</gco:Integer>
+          </gmd:geometricObjectCount>
+        </gmd:MD_GeometricObjects>
+      </gmd:geometricObjects>
+    </gmd:MD_VectorSpatialRepresentation>
+  </gmd:spatialRepresentationInfo>
+  <gmd:spatialRepresentationInfo>
+    <gmd:MD_GridSpatialRepresentation>
+      <gmd:numberOfDimensions>
+        <gco:Integer>2</gco:Integer>
+      </gmd:numberOfDimensions>
+      <gmd:cellGeometry>
+        <gmd:MD_CellGeometryCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_CellGeometryCode" codeListValue="area">area</gmd:MD_CellGeometryCode>
+      </gmd:cellGeometry>
+      <gmd:transformationParameterAvailability>
+        <gco:Boolean>true</gco:Boolean>
+      </gmd:transformationParameterAvailability>
+    </gmd:MD_GridSpatialRepresentation>
+  </gmd:spatialRepresentationInfo>
+  <gmd:referenceSystemInfo>
+    <gmd:MD_ReferenceSystem>
+      <gmd:referenceSystemIdentifier>
+        <gmd:RS_Identifier>
+          <gmd:code>
+            <gco:CharacterString>4326</gco:CharacterString>
+          </gmd:code>
+          <gmd:codeSpace>
+            <gco:CharacterString>EPSG</gco:CharacterString>
+          </gmd:codeSpace>
+        </gmd:RS_Identifier>
+      </gmd:referenceSystemIdentifier>
+    </gmd:MD_ReferenceSystem>
+  </gmd:referenceSystemInfo>
+  <gmd:identificationInfo>
+    <gmd:MD_DataIdentification>
+      <gmd:citation>
+        <gmd:CI_Citation>
+          <gmd:title>
+            <gco:CharacterString>Clasificación de humedales basada en asociaciones de vegetación hidrofítica en los complejos de humedales de Colombia. Año 2014. Escala 1:100000.</gco:CharacterString>
+          </gmd:title>
+          <gmd:alternateTitle>
+            <gco:CharacterString>Mapa Inventario nacional de humedales a escala 1:100.000 (versión preliminar)</gco:CharacterString>
+          </gmd:alternateTitle>
+          <gmd:date>
+            <gmd:CI_Date>
+              <gmd:date>
+                <gco:Date>2014-07-31</gco:Date>
+              </gmd:date>
+              <gmd:dateType>
+                <gmd:CI_DateTypeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="creation">creation</gmd:CI_DateTypeCode>
+              </gmd:dateType>
+            </gmd:CI_Date>
+          </gmd:date>
+          <gmd:date>
+            <gmd:CI_Date>
+              <gmd:date>
+                <gco:Date>2027-01-15</gco:Date>
+              </gmd:date>
+              <gmd:dateType>
+                <gmd:CI_DateTypeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="revision">revision</gmd:CI_DateTypeCode>
+              </gmd:dateType>
+            </gmd:CI_Date>
+          </gmd:date>
+          <gmd:identifier>
+            <gmd:MD_Identifier>
+              <gmd:code>
+                <gco:CharacterString>https://doi.org/10.5072/FK2/EJEMPLO1</gco:CharacterString>
+              </gmd:code>
+            </gmd:MD_Identifier>
+          </gmd:identifier>
+          <gmd:citedResponsibleParty>
+            <gmd:CI_ResponsibleParty>
+              <gmd:organisationName>
+                <gco:CharacterString>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</gco:CharacterString>
+              </gmd:organisationName>
+              <gmd:role>
+                <gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="author">author</gmd:CI_RoleCode>
+              </gmd:role>
+            </gmd:CI_ResponsibleParty>
+          </gmd:citedResponsibleParty>
+          <gmd:citedResponsibleParty>
+            <gmd:CI_ResponsibleParty>
+              <gmd:individualName>
+                <gco:CharacterString>Pepito Pérez</gco:CharacterString>
+              </gmd:individualName>
+              <gmd:organisationName>
+                <gco:CharacterString>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</gco:CharacterString>
+              </gmd:organisationName>
+              <gmd:role>
+                <gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="resourceProvider">resourceProvider</gmd:CI_RoleCode>
+              </gmd:role>
+            </gmd:CI_ResponsibleParty>
+          </gmd:citedResponsibleParty>
+          <gmd:citedResponsibleParty>
+            <gmd:CI_ResponsibleParty>
+              <gmd:individualName>
+                <gco:CharacterString>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</gco:CharacterString>
+              </gmd:individualName>
+              <gmd:role>
+                <gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="custodian">custodian</gmd:CI_RoleCode>
+              </gmd:role>
+            </gmd:CI_ResponsibleParty>
+          </gmd:citedResponsibleParty>
+          <gmd:presentationForm>
+            <gmd:CI_PresentationFormCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_PresentationFormCode" codeListValue="mapDigital">mapDigital</gmd:CI_PresentationFormCode>
+          </gmd:presentationForm>
+        </gmd:CI_Citation>
+      </gmd:citation>
+      <gmd:abstract>
+        <gco:CharacterString>TESTUbicación de las localidades a nivel nacional con estudios en flora de humedales. La información ha sido obtenida mediante revisión bibliográfica de textos, artículos científicos, informes técnicos y documentos oficiales, con reportes de plantas encontradas en los diferentes humedales a nivel nacional. Cada localidad está unida a la clasificación de humedales que actualmente adelanta el Instituto Humboldt (año 2014), y tiene la descripción de la macrounidad nacional a la que pertenece, junto con datos geográficos de departamento, municipio, vereda, localidad cercana, altitud y su respectivas coordenadas geográficas en formato WGS84.</gco:CharacterString>
+      </gmd:abstract>
+      <gmd:purpose>
+        <gco:CharacterString>Esta información integra productos geográficos generados por el contrato de prestación de servicios No. 14-14-0025-252PS suscrito entre Pepito Pérez y el Instituto de Investigaciones Biológicas Alexander von Humboldt, que tiene por objeto prestar los servicios profesionales para elaborar una propuesta de clasificación de humedales basada en asociaciones de vegetación hidrofítica en los complejos de humedales de Colombia, que se articule con la clasificación que actualmente está en proceso de elaboración por parte del Instituto Humboldt.</gco:CharacterString>
+      </gmd:purpose>
+      <gmd:credit>
+        <gco:CharacterString>La información de las localidades fue obtenida de: • Hernández R., Victorino I., Castro L.G. y Eraso L. 2014. Estado del conocimiento de los humedales continentales en Colombia. Informe final. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt Fundación Humedales. Bogotá. 54p. • Duivenvoorden J.F. 1995. Tree Species Composition and Rain Forest-Environment Relationships in the Middle Caquetá Area, Colombia, NW Amazonia. Vegetatio 120: 91-113 • Rangel-Ch, J.O. ed., 2004. Colombia diversidad biótica IV. El Chocó biogeográfico / Costa Pacífica, Bogotá: Instituto de Ciencias Naturales, Universidad Nacional de Colombia. • Fundación Alma. 2012. accedido a través del portal de datos del SIB Colombia, Caracterización florística de las ciénagas en Gamarra y Barrancabermeja de 2012, http://data.sibcolombia.net/datasets/resource/54 • Fundacion Estacion Biológica Guaycanal. s.f. Parcela Permanente en el Pantano Martos, http://data.sibcolombia.net/datasets/resource/52 Rights as supplied: Este trabajo está bajo una licencia Creative Commons Zero (CC0) 1.0 http://creativecommons.org/publicdomain/zero/1.0/legalcode • Duque, A., Cárdenas, D., Rodríguez, N. 2003. Dominancia florística y variabilidad estructural es bosques de tierra firme en el noroccidente de la Amazonia Colombiana. Caldasia 25(1):139-152 • Arellano-P, H., Rangel-Ch., O. 2008. Patrones en la distribución de la vegetación en áreas de páramo de Colombia: heterogeneidad y dependencia espacial. Caldasia 30(2):355-412 • Cantillo-H, E.E., Rangel-Ch., O. 2008. Aspectos de la estructura y del patrón de riqueza de la vegetación arbórea del trapecio amazónico. Pág. 55-87. En: Rangel-Ch., J.O. (ed). Colombia Diversidad Biótica VII: Vegetación, palinología y paleontología de la amazonia colombiana. Universidad Nacional de Colombia, Facultad de Ciencias, Instituto de Ciencias Naturales. Bogotá. 423 p. • Pinzón, L., Castellano C., Cardona A., Mora C., Vargas O. 2011. Caracterización de las comunidades vegetales presentes en el Bloque Cubiro, Casanare (Colombia). Pág. 99-154. En: León-S. T. (ed). Mamíferos, reptiles y ecosistemas del Bloque Cubiro (Casanare): Educación ambiental para la conservación. Instituto de Estudios Ambientales Universidad Nacional de Colombia, Alange Energy Group. Bogotá. 432p • Mora C., Castellano C., Cardona A., Pinzón L., Vargas O. 2011. Geología, geomorfología, clima y vegetación. Pág. 49-73. En: León-S. T. (ed). Mamíferos, reptiles y ecosistemas del Bloque Cubiro (Casanare): Educación ambiental para la conservación. Instituto de Estudios Ambientales Universidad Nacional de Colombia, Alange Energy Group. Bogotá. 432p • Rudas-Ll. A. &amp; A. Prieto-C. 1998. Análisis Florístico del Parque Nacional Natural Amacayacu e Isla Mocagua, Amazonas (Colombia). Caldasia 20 (2) 142-172 • Rangel-Ch, J. O. (Ed.). 2000. Colombia Diversidad Biótica. Universidad Nacional de Colombia-Instituto de Ciencias Naturales- Instituto Alexander von Humboldt. Bogotá D.C. 866 pp. • Prieto-Cruz A. 2009. Vegetación. 97-114 pp. En: Villarreal-Leal H., Álvarez-Rebolledo M., Higuera-Díaz M., Aldana-Domínguez J., Bogotá- Gregory J. D., Villa-Navarro F. A., Von Hildebrandt P., Prieto-Cruz A., Maldonado-Ocampo J. A., Umaña-Villaveces A.M., Sierra S. y Forero F. 2009. Caracte- rización de la biodiversidad de la selva de Matavén (sector centro-oriental) Vichada, Colombia. Instituto de Investiga- ción de Recursos Biológicos Alexander von Humboldt y Aso- ciación de Cabildos y Autoridades Tradicionales Indígenas de la selva de Matavén (Acatisema). Bogotá, D. C., Colombia. 186 p. + DVD. • Rudas-Ll. A. &amp; A. Prieto-C. 1998. Análisis Florístico del Parque Nacional Natural Amacayacu e Isla Mocagua, Amazonas (Colombia). Caldasia 20 (2) 142-172 • Idárraga A., Pérez J. 2011. Análisis de la composición y distribución de la vegetación de los humedales adyacentes a la ciénaga el encanto, región del magdalena medio. Pág. 47-74. En: Alvarez E., Cogollo A. y Cuartas C. (eds). Ecología de Humedales del Magdalena Medio: el caso del complejo de Ciénagas de Cachimbero, Caño Negro, La Chiquita y el Encanto en Cimitarra, Santander (Colombia). Isagen, CAS, Holos, JAUM, Universidad de Antioquia. Medellín. 212p. • Castro-L. F. 2010, Flora de la Cuenca del Orinoco útil para el sostenimiento de la diversidad íctica regional. Pág. 385-407. En: • Pinilla, E. Alternativa para un Plan de Gestión socioambiental como parte estructural de conservación del Humedal de la Vaca según el Decreto 619 de 2000 de la Ciudad de Bogotá D.C. Bogotá. 172 pp. • Parques Nacionales Naturales de Colombia, Consejos Comunitarios de Juanchaco, La Barra, Puerto-España Miramar, Ladrilleros, La Plata-Bahía Málaga y WWF Colombia. 2009. Ampliación y Declaratoria de Nuevas Áreas Protegidas. Propuesta de Declaratoria Parque Nacional Natural Bahía Málaga. Síntesis para su justificación. 35 pp. • Klínger-Brahan, W. y N. Obando-Mosquera. 2009. Análisis comparativo del estado de los ecosistemas de manglar entre los municipios de la costa pacífica chocoana. Instituto de Investigaciones ambientales del Pacífico. Bioetnia 6(2): 102-109. • "Castro Rodríguez S. Y. 2012. Análisis florístico y fitogeográfico de ambientes asociados al complejo de ciénagas de Zapatosa (Cesar) en el Caribe colombiano. Trabajo de Grado. Universidad Nacional de Colombia • Facultad de Ciencias, Departamento de Biología, Bogota D. C., 146 pp" • González, H., H. D. Gómez y F. J. Arteaga. 1991. Aspectos estructurales de un bosque de cativo en la región del bajo Atrato, Colombia. Revista Facultad Nacional de Agronomía 44 (1 y 2): 3-50. Medellín, Colombia • INVEMAR, Universidad del Valle e INCIVA. 2006. BIOMÁLAGA: Bases científicas y valoración de la biodiversidad marina y costera de Bahía Málaga (Valle del Cauca), como uno de los instrumentos necesarios para que sea considerada un área protegida. Informe. Científico Final. Cali, Colombia. 813 pp. • Molano-Barrero, J. Biogeografía orinocense versus modelos de desarrollo insostenible. En: Revista Semillas. La Orinoquía - contexto histórico, biogeográfico y político. Pp. 7-13. • Orjuela Rojas, A. M. 2008. Caracterización estructural del Bosque de Manglar entre los ríos Palomino y Tapias en el departamento de la Guajira Caribe colombiano. Universidad de Bogotá Jorge Tadeo Lozano. Facultad de Ciencias Naturales. Programa de Biología Marina. Santa Marta. 121 p + Anexos • Durán-Suárez L. R, H. E. Terneus-Jácome, R. A. Gavilán-Díaz, J. A. Posada-García. 2011. COMPOSICIÓN Y ESTRUCTURA DE UN ENSAMBLE DE PLANTAS ACUÁTICAS VASCULARES DE UNA REPRESA ALTO ANDINA (SANTANDER), COLOMBIA. ACTUALIDADES BIOLÓGICAS, 94: 51-68 • DURAN SUAREZ L. R. 2009. COMPOSICION Y ESTRUCTURA DE UN ENSAMBLE DE PLANTAS ACUATICAS VASCULARES DE UNA REPRESA ALTO ANDINA (SANTANDER-COLOMBIA). TRABAJO DE GRADO. Universidad Industrial de Santander, Escuela de Biología. Bucaramanga • Herrera Gamba C. M. 2005. El humedal Juan Amarillo como hábitat de aves. Trabajo de Grado. Pontificia Universidad Javeriana. Bogota D.C. 139p • Serrano Díaz, L. A., L. Botero, P. Cardona y J. E. Mancera-Pineda. 1995. Estructura del manglar en el delta exterior del río Magdalena-Ciénaga Grande de Santa Marta, una zona tensionada por alteraciones del equilibrio hídrico. Boletín de Investigaciones Marinas y Costeras 24(1): 135-164. • Valle, A. G., A. M. Osorno-Arango y D. L. Gil-Agudelo. 2011. Estructura y regeneración del bosque de manglar de la ciénaga de Cholón, Isla Barú, Parque Nacional Natural Corales del Rosario y de San Bernardo, Caribe colombiano. Boletín de Investigaciones Marinas y Costeras 40(1): 115-130. • COGOLLO RIVERA C. C. y G. C. JARAMILLO GIRALDO. 2005. ESTUDIO DE LA ESTRUCTURA Y DIVERSIDAD DE TRES COMUNIDADES DE ÁRBOLES EN EL DELTA DEL RIO SAN JUÁN, CHOCÓ, COLOMBIA. Trabajo de Grado. Universidad de Antioquia Departamento de Biologia, Medellín, 32pp • Corporación Autónoma Regional de Risaralda - CARDER. 2013. Fichas descriptivas municipio de Pereira - Ficha 38 Humedal sin nombre conocido. En: CARDER. 2013. HUMEDALES DEL DEPARTAMENTO DE RISARALDA. Pereira. Pág. Web: http://www.carder.gov.co/web/es/fichas-descriptivas#fichas_descriptivas. • Corporación Autónoma Regional de Risaralda - CARDER. 2013. Fichas descriptivas municipio de Pereira - Ficha 41-42 Humedales sin nombre conocido. En: CARDER. 2013. HUMEDALES DEL DEPARTAMENTO DE RISARALDA. Pereira. Pág. Web: http://www.carder.gov.co/web/es/fichas-descriptivas#fichas_descriptivas. • Corporación Autónoma Regional de Risaralda - CARDER. 2013. Fichas descriptivas municipio de Pereira - Ficha 52 Humedal sin nombre conocido. En: CARDER. 2013. HUMEDALES DEL DEPARTAMENTO DE RISARALDA. Pereira. Pág. Web: http://www.carder.gov.co/web/es/fichas-descriptivas#fichas_descriptivas. • Corporación Autónoma Regional de Risaralda - CARDER. 2013. Fichas descriptivas municipio de Pereira - Ficha 61-62 Humedales sin nombre conocido. En: CARDER. 2013. HUMEDALES DEL DEPARTAMENTO DE RISARALDA. Pereira. Pág. Web: http://www.carder.gov.co/web/es/fichas-descriptivas#fichas_descriptivas, consultado 23 de agosto de 2013. • INVEMAR, CRC, CORPONARIÑO, IIAP, Consejos Comunitarios de Guajuí, Bajo Guapi, Chanzará, Unicosta y Alto de Sequihonda. 2003. Formulación del Plan de Manejo Integrado de la Zona Costera para el Complejo de Las Bocanas de Guapi-Iscuandé. Fase I - Caracterización y Diagnóstico. Sierra P y López A (editores). Santa Marta. 575 pp. • Urrego, L. E., L. A. Molina, D. H. Urrego, L. F. Ramírez. 2006. Holocene space–time succession of the Middle Atrato wetlands, Chocó biogeographic region, Colombia. Palaeogeography, Palaeoclimatology, Palaeoecology 234: 45-61. • Solarte, Y., R. González, J. C. Hurtado y A. Alzate. 1994. Influencia de la vegetación en la presencia, Distribución y abundancia de criaderos de tres especies de Anopheles (DIP.: CULICIDAE) en la parte baja del Río Naya, costa pacífica de Colombia. Boletín del Museo de Entomología Universidad del Valle. 2(1,2):55-71. Cali, Colombia. • Hernández-R., J. y J.O. Rangel-Ch. 2009. La vegetación del Humedal de Jaboque (Bogotá, D.C.). Caldasia Vol.31(2), p.355. • Del Valle-Arango, J. I. 1996. Los bosques de guandal del delta del río Patía (Colombia). Revista de la Academia Colombiana de las Ciencias Exactas 20(78): 475-489. • Cortés Castillo, D. V. y J. O. Rangel-Ch. 2011. Los Bosques de mangle en un gradiente de salinidad en la bahía de Cispatá - Boca Tinajones, Departamento de Córdoba-Colombia. Caldasia 33(1): 155-176. • Zambrano, E. C., R. D. Zambrano-Escamilla, C. H. y D. J. Rubiano-Rubiano. 1996. Mapas del bosque de manglar de la Costa Pacífica Colombiana años 1969, 1996 y Multitemporal. Ministerio del MedioAmbiente, y Corporación Nacional de Investigación y Fomento Forestal - CONIF. 35 pp. • Ibarra, K. P., C.A. Villamil, E.A. Viloria, D. Vega, P. A. Bautista, B.C. Cadavid, J.P. Parra, L.F. Espinosa, M.C. Gómez, C. M. Agudelo, L.V. Perdomo, D. Mármol y M. Rueda. 2013. Monitoreo de las condiciones ambientales y los cambios estructurales y funcionales de las comunidades vegetales y de los recursos pesqueros durante la rehabilitación de la Ciénaga Grande de Santa Marta. INVEMAR. Informe Técnico Final 2012. Santa Marta 130 p.+ anexos. • López-Rodríguez, A., et al . 2009. Ordenamiento ambiental de los manglares del municipio de López de Micay, departamento del Cauca (Pacífico colombiano). Serie de Documentos Generales INVEMAR No 34. 197 pp. • Sierra-Correa, P. et al. 2009. Ordenamiento ambiental de los manglares del municipio de Timbiquí, departamento del Cauca (Pacífico colombiano). Serie de documentos generales INVEMAR No 32. 198 p. • Moreno-Valderrama, H. 2006. Parque Nacional Natural y sitio de patrimonio mundial Los Katíos. Plan de manejo 2005 – 2009. Unidad Aministrativa Especial del Sistema de Parques Nacionales Naturales - UAESPNN, Territorial Nororriental. Turbo, Antioquia. 274 pp. • MAVDT, CorpaMag e Invemar. 2004. Plan de manejo para el sitio ramsar y reserva de la biosfera, sistema delta estuarino del río Magdalena, Ciénaga Grande de Santa Marta. MAVDT (Ministerio de Ambiente, Vivienda y Desarrollo Territorial), CorpaMag (Corporación Autónoma Regional del Magdalena), Invemar (Instituto de Investigaciones Marinas y Costeras "José Benito Vives de Andreis"), Bogotá, 179 pp. • INVEMAR, CRC y CORPONARIÑO. 2006. Unidad Ambiental Costera de la Llanura Aluvial del Sur: Caracterización, diagnóstico integrado y Zonificación Ambiental. A. López (ed). Santa Marta. 383 pp. • Lasso, C. A., A. Rial y V. González-B. (Editores). 2013. VII. Morichales y canangunchales de la Orinoquia y Amazonia: Colombia - Venezuela. Parte I. Serie Editorial Recursos Hidrobiológicos y Pesqueros Continen- tales de Colombia. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH). Bogotá, D. C., Colombia. 344 pp • Rangel-Ch, J.O., Aguilar-P, M., Sánchez-C., H., Lowy-C, P., Garzón A., Sánchez, L.A.. 1997. Región de la Amazonia. En: Colombia Diversidad Biótica IX Ciénagas de Córdoba: Biodiversidad, Ecología y manejo ambiental • Rangel-Ch, J.O.. 1997. Parque Nacional Natural Amacayacú. En: Colombia Diversidad Biótica IX Ciénagas de Córdoba: Biodiversidad, Ecología y manejo ambiental • Rangel-Ch, J.O., Garzón A.. 1997. Macizo Central Colombiano. En: Colombia Diversidad Biótica IX Ciénagas de Córdoba: Biodiversidad, Ecología y manejo ambiental • Lasso, C. A., A. Rial y V. González-B. (Editores).. 2013. Morichales y Cananguchales de la Orinoquia y Amazonia: Colombia - Venezuela. Parte 1 • Duivenvoorden J.F. 1995. Tree Species Composition and Rain Forest-Environment Relationships in the Middle Caquetá Area, Colombia, NW Amazonia. Vegetatio 120: 91-113</gco:CharacterString>
+      </gmd:credit>
+      <gmd:pointOfContact>
+        <gmd:CI_ResponsibleParty>
+          <gmd:organisationName>
+            <gco:CharacterString>Pepito Pérez</gco:CharacterString>
+          </gmd:organisationName>
+          <gmd:contactInfo>
+            <gmd:CI_Contact>
+              <gmd:address>
+                <gmd:CI_Address>
+                  <gmd:electronicMailAddress>
+                    <gco:CharacterString>example1@providor.example</gco:CharacterString>
+                  </gmd:electronicMailAddress>
+                </gmd:CI_Address>
+              </gmd:address>
+            </gmd:CI_Contact>
+          </gmd:contactInfo>
+          <gmd:role>
+            <gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="pointOfContact">pointOfContact</gmd:CI_RoleCode>
+          </gmd:role>
+        </gmd:CI_ResponsibleParty>
+      </gmd:pointOfContact>
+      <gmd:pointOfContact>
+        <gmd:CI_ResponsibleParty>
+          <gmd:individualName>
+            <gco:CharacterString>Fulanita Gómez</gco:CharacterString>
+          </gmd:individualName>
+          <gmd:organisationName>
+            <gco:CharacterString>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</gco:CharacterString>
+          </gmd:organisationName>
+          <gmd:contactInfo>
+            <gmd:CI_Contact>
+              <gmd:address>
+                <gmd:CI_Address>
+                  <gmd:electronicMailAddress>
+                    <gco:CharacterString>example2@providor.example</gco:CharacterString>
+                  </gmd:electronicMailAddress>
+                </gmd:CI_Address>
+              </gmd:address>
+            </gmd:CI_Contact>
+          </gmd:contactInfo>
+          <gmd:role>
+            <gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="pointOfContact">pointOfContact</gmd:CI_RoleCode>
+          </gmd:role>
+        </gmd:CI_ResponsibleParty>
+      </gmd:pointOfContact>
+      <gmd:pointOfContact>
+        <gmd:CI_ResponsibleParty>
+          <gmd:organisationName>
+            <gco:CharacterString>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</gco:CharacterString>
+          </gmd:organisationName>
+          <gmd:contactInfo>
+            <gmd:CI_Contact>
+              <gmd:address>
+                <gmd:CI_Address>
+                  <gmd:electronicMailAddress>
+                    <gco:CharacterString>i2d@humboldt.org.co</gco:CharacterString>
+                  </gmd:electronicMailAddress>
+                </gmd:CI_Address>
+              </gmd:address>
+            </gmd:CI_Contact>
+          </gmd:contactInfo>
+          <gmd:role>
+            <gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="pointOfContact">pointOfContact</gmd:CI_RoleCode>
+          </gmd:role>
+        </gmd:CI_ResponsibleParty>
+      </gmd:pointOfContact>
+      <gmd:resourceMaintenance>
+        <gmd:MD_MaintenanceInformation>
+          <gmd:maintenanceAndUpdateFrequency>
+            <gmd:MD_MaintenanceFrequencyCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_MaintenanceFrequencyCode" codeListValue="notPlanned">notPlanned</gmd:MD_MaintenanceFrequencyCode>
+          </gmd:maintenanceAndUpdateFrequency>
+        </gmd:MD_MaintenanceInformation>
+      </gmd:resourceMaintenance>
+      <gmd:graphicOverview>
+        <gmd:MD_BrowseGraphic>
+          <gmd:fileName>
+            <gco:CharacterString>https://geonetwork.humboldt.org.co/geonetwork/srv/api/records/19a4813a-b091-4f2f-9362-0331ffdfdfdc/attachments/localidadesHUM.png</gco:CharacterString>
+          </gmd:fileName>
+          <gmd:fileType>
+            <gco:CharacterString>png</gco:CharacterString>
+          </gmd:fileType>
+        </gmd:MD_BrowseGraphic>
+      </gmd:graphicOverview>
+      <gmd:descriptiveKeywords>
+        <gmd:MD_Keywords>
+          <gmd:keyword>
+            <gco:CharacterString>Cundinamarca</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Colombia</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Rio Frio</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Región Andina</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Chía</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Humedal de la Conejera</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Sur America</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:type>
+            <gmd:MD_KeywordTypeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="place">place</gmd:MD_KeywordTypeCode>
+          </gmd:type>
+        </gmd:MD_Keywords>
+      </gmd:descriptiveKeywords>
+      <gmd:descriptiveKeywords>
+        <gmd:MD_Keywords>
+          <gmd:keyword>
+            <gco:CharacterString>2014</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:type>
+            <gmd:MD_KeywordTypeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="temporal">temporal</gmd:MD_KeywordTypeCode>
+          </gmd:type>
+        </gmd:MD_Keywords>
+      </gmd:descriptiveKeywords>
+      <gmd:descriptiveKeywords>
+        <gmd:MD_Keywords>
+          <gmd:keyword>
+            <gco:CharacterString>Nombre geográfico</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Humedal</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Corporaciones autónomas regionales</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Espejo de agua</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>CAR</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Toponimo</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:keyword>
+            <gco:CharacterString>Cuerpo de agua</gco:CharacterString>
+          </gmd:keyword>
+          <gmd:type>
+            <gmd:MD_KeywordTypeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="theme">theme</gmd:MD_KeywordTypeCode>
+          </gmd:type>
+        </gmd:MD_Keywords>
+      </gmd:descriptiveKeywords>
+      <gmd:descriptiveKeywords>
+        <gmd:MD_Keywords>
+          <gmd:keyword>
+            <gco:CharacterString>Map Files</gco:CharacterString>
+          </gmd:keyword>
+        </gmd:MD_Keywords>
+      </gmd:descriptiveKeywords>
+      <gmd:resourceConstraints>
+        <gmd:MD_LegalConstraints>
+          <gmd:useLimitation>
+            <gco:CharacterString>CC BY NC 4.0 - Libre a nivel interno y externo https://creativecommons.org/licenses/by-nc/4.0/</gco:CharacterString>
+          </gmd:useLimitation>
+          <gmd:useConstraints>
+            <gmd:MD_RestrictionCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_RestrictionCode" codeListValue="license">license</gmd:MD_RestrictionCode>
+          </gmd:useConstraints>
+          <gmd:otherConstraints>
+            <gco:CharacterString>Fully open access (internal/external)</gco:CharacterString>
+          </gmd:otherConstraints>
+        </gmd:MD_LegalConstraints>
+      </gmd:resourceConstraints>
+      <gmd:spatialRepresentationType>
+        <gmd:MD_SpatialRepresentationTypeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_SpatialRepresentationTypeCode" codeListValue="vector">vector</gmd:MD_SpatialRepresentationTypeCode>
+      </gmd:spatialRepresentationType>
+      <gmd:spatialResolution>
+        <gmd:MD_Resolution>
+          <gmd:equivalentScale>
+            <gmd:MD_RepresentativeFraction>
+              <gmd:denominator>
+                <gco:Integer>100000</gco:Integer>
+              </gmd:denominator>
+            </gmd:MD_RepresentativeFraction>
+          </gmd:equivalentScale>
+        </gmd:MD_Resolution>
+      </gmd:spatialResolution>
+      <gmd:spatialResolution>
+        <gmd:MD_Resolution>
+          <gmd:distance>
+            <gco:Distance uom="m">30</gco:Distance>
+          </gmd:distance>
+        </gmd:MD_Resolution>
+      </gmd:spatialResolution>
+      <gmd:language>
+        <gmd:LanguageCode codeList="http://www.loc.gov/standards/iso639-2/" codeListValue="spa" codeSpace="ISO639-2">spa</gmd:LanguageCode>
+      </gmd:language>
+      <gmd:characterSet>
+        <gmd:MD_CharacterSetCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_CharacterSetCode" codeListValue="utf8">utf8</gmd:MD_CharacterSetCode>
+      </gmd:characterSet>
+      <gmd:topicCategory>
+        <gmd:MD_TopicCategoryCode>environment</gmd:MD_TopicCategoryCode>
+      </gmd:topicCategory>
+      <gmd:topicCategory>
+        <gmd:MD_TopicCategoryCode>inlandWaters</gmd:MD_TopicCategoryCode>
+      </gmd:topicCategory>
+      <gmd:environmentDescription>
+        <gco:CharacterString>Esri ArcGIS; Microsoft Windows 7 Version 6.1; Esri ArcGIS 10.2.0.3348</gco:CharacterString>
+      </gmd:environmentDescription>
+      <gmd:extent>
+        <gmd:EX_Extent>
+          <gmd:geographicElement>
+            <gmd:EX_GeographicBoundingBox>
+              <gmd:westBoundLongitude>
+                <gco:Decimal>-78.94157</gco:Decimal>
+              </gmd:westBoundLongitude>
+              <gmd:eastBoundLongitude>
+                <gco:Decimal>-67.85222</gco:Decimal>
+              </gmd:eastBoundLongitude>
+              <gmd:southBoundLatitude>
+                <gco:Decimal>-3.8411</gco:Decimal>
+              </gmd:southBoundLatitude>
+              <gmd:northBoundLatitude>
+                <gco:Decimal>11.25902</gco:Decimal>
+              </gmd:northBoundLatitude>
+            </gmd:EX_GeographicBoundingBox>
+          </gmd:geographicElement>
+        </gmd:EX_Extent>
+      </gmd:extent>
+    </gmd:MD_DataIdentification>
+  </gmd:identificationInfo>
+  <gmd:distributionInfo>
+    <gmd:MD_Distribution>
+      <gmd:distributionFormat>
+        <gmd:MD_Format>
+          <gmd:name>
+            <gco:CharacterString>ESRI shapefile (shp)</gco:CharacterString>
+          </gmd:name>
+          <gmd:version gco:nilReason="unknown"/>
+        </gmd:MD_Format>
+      </gmd:distributionFormat>
+      <gmd:distributor>
+        <gmd:MD_Distributor>
+          <gmd:distributorContact>
+            <gmd:CI_ResponsibleParty>
+              <gmd:organisationName>
+                <gco:CharacterString>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</gco:CharacterString>
+              </gmd:organisationName>
+              <gmd:role>
+                <gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="distributor">distributor</gmd:CI_RoleCode>
+              </gmd:role>
+            </gmd:CI_ResponsibleParty>
+          </gmd:distributorContact>
+        </gmd:MD_Distributor>
+      </gmd:distributor>
+      <gmd:transferOptions>
+        <gmd:MD_DigitalTransferOptions>
+          <gmd:onLine>
+            <gmd:CI_OnlineResource>
+              <gmd:linkage>
+                <gmd:URL>https://doi.org/10.5072/FK2/EJEMPLO1</gmd:URL>
+              </gmd:linkage>
+              <gmd:protocol>
+                <gco:CharacterString>WWW:LINK</gco:CharacterString>
+              </gmd:protocol>
+              <gmd:name>
+                <gco:CharacterString>Dataverse</gco:CharacterString>
+              </gmd:name>
+              <gmd:function>
+                <gmd:CI_OnLineFunctionCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_OnLineFunctionCode" codeListValue="information">information</gmd:CI_OnLineFunctionCode>
+              </gmd:function>
+            </gmd:CI_OnlineResource>
+          </gmd:onLine>
+          <gmd:onLine>
+            <gmd:CI_OnlineResource>
+              <gmd:linkage>
+                <gmd:URL>https://geonetwork.humboldt.org.co/geonetwork/srv/spa/catalog.search#/metadata/19a4813a-b091-4f2f-9362-0331ffdfdfdc</gmd:URL>
+              </gmd:linkage>
+              <gmd:name>
+                <gco:CharacterString>GeoNetwork I2D</gco:CharacterString>
+              </gmd:name>
+              <gmd:description>
+                <gco:CharacterString>Migrado desde GeoNetwork I2D</gco:CharacterString>
+              </gmd:description>
+            </gmd:CI_OnlineResource>
+          </gmd:onLine>
+        </gmd:MD_DigitalTransferOptions>
+      </gmd:transferOptions>
+    </gmd:MD_Distribution>
+  </gmd:distributionInfo>
+  <gmd:dataQualityInfo>
+    <gmd:DQ_DataQuality>
+      <gmd:scope>
+        <gmd:DQ_Scope>
+          <gmd:level>
+            <gmd:MD_ScopeCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset">dataset</gmd:MD_ScopeCode>
+          </gmd:level>
+          <gmd:levelDescription>
+            <gmd:MD_ScopeDescription>
+              <gmd:other>
+                <gco:CharacterString>Escribir aca un resumen del proceso o los procesos de calidad efectuados y sus resultados.</gco:CharacterString>
+              </gmd:other>
+            </gmd:MD_ScopeDescription>
+          </gmd:levelDescription>
+        </gmd:DQ_Scope>
+      </gmd:scope>
+      <gmd:lineage>
+        <gmd:LI_Lineage>
+          <gmd:statement>
+            <gco:CharacterString>Linaje:
+Esta elaborado a partir de información basica 1:100.000 del Igac y trabajo de campo.</gco:CharacterString>
+          </gmd:statement>
+        </gmd:LI_Lineage>
+      </gmd:lineage>
+    </gmd:DQ_DataQuality>
+  </gmd:dataQualityInfo>
+</gmd:MD_Metadata>
