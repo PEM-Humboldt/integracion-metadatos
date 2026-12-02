@@ -1,0 +1,1645 @@
+{
+ "id": 3002,
+ "identifier": "FK2/DWCA2",
+ "persistentUrl": "https://doi.org/10.5072/FK2/DWCA2",
+ "protocol": "doi",
+ "authority": "10.5072",
+ "separator": "/",
+ "publisher": "Catálogo de Datos de la I2D",
+ "publicationDate": "2027-01-15",
+ "metadataLanguage": "es",
+ "datasetVersion": {
+  "id": 4002,
+  "versionNumber": 1,
+  "versionMinorNumber": 0,
+  "versionState": "RELEASED",
+  "lastUpdateTime": "2027-01-15T10:00:00Z",
+  "releaseTime": "2027-01-15T10:00:00Z",
+  "createTime": "2027-01-10T09:00:00Z",
+  "metadataBlocks": {
+   "citation": {
+    "name": "citation",
+    "fields": [
+     {
+      "typeName": "title",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "Registros biológicos de peces de agua dulce del Santuario de Fauna y Flora los Flamencos, La Guajira – FPV Guajira"
+     },
+     {
+      "typeName": "otherId",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "otherIdAgency": {
+         "typeName": "otherIdAgency",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IPT Ceiba (I2D)"
+        },
+        "otherIdValue": {
+         "typeName": "otherIdValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://i2d.humboldt.org.co/resource?id=fpv-guajira_peces_flamencos/v1.3"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "dsDescription",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "dsDescriptionValue": {
+         "typeName": "dsDescriptionValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>I2D-BIO_2026_020. El presente conjunto de datos reporta la distribución de la abundancia de 449 individuos de peces dulceacuícolas, capturados en diez (10) puntos de muestreo, ubicados en ecosistemas de lagunas costeras, pantanos dulceacuícolas y salobres y los brazos de la desembocadura del río Camarones, al interior del Santuario de Flora y Fauna Los Flamencos; ubicado en el corregimiento de Camarones, en el distrito de Riohacha, departamento de La Guajira, Colombia. los ejemplares colectados se encuentran depositados en la Colección de Peces de Agua Dulce del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH-P), en el claustro San Agustín, en Villa de Leyva.</p>"
+        },
+        "dsDescriptionDate": {
+         "typeName": "dsDescriptionDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2026-06-01"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "subject",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Earth and Environmental Sciences"
+      ]
+     },
+     {
+      "typeName": "keyword",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Occurrence"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "GBIF Dataset Type Vocabulary"
+        },
+        "keywordVocabularyURI": {
+         "typeName": "keywordVocabularyURI",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Specimen"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "GBIF Dataset Subtype Vocabulary"
+        },
+        "keywordVocabularyURI": {
+         "typeName": "keywordVocabularyURI",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Diversidad íctica"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "peces dulceacuícolas"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "marinos y estuarinos del santuario de Flora y Fauna Los Flamencos ."
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "language",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Spanish, Castilian"
+      ]
+     },
+     {
+      "typeName": "distributionDate",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "2026-06-01"
+     },
+     {
+      "typeName": "author",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Comunidad Loma Fresca"
+        }
+       },
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Consejo Comunitario Ancestral Afrodescendiente de Camarones"
+        }
+       },
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       },
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Parques Nacionales Naturales de Colombia"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "producer",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Comunidad Loma Fresca"
+        }
+       },
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Consejo Comunitario Ancestral Afrodescendiente de Camarones"
+        }
+       },
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "producerAbbreviation": {
+         "typeName": "producerAbbreviation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IAvH"
+        },
+        "producerURL": {
+         "typeName": "producerURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://www.humboldt.org.co"
+        },
+        "producerLogoURL": {
+         "typeName": "producerLogoURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-iavh.png"
+        }
+       },
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Parques Nacionales Naturales de Colombia"
+        }
+       },
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "López, Perencejo"
+        },
+        "producerAffiliation": {
+         "typeName": "producerAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       },
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sánchez, Juanita"
+        },
+        "producerAffiliation": {
+         "typeName": "producerAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Consejo Comunitario Ancestral Afrodescendiente de Camarones"
+        }
+       },
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Herrera, Mariquita"
+        },
+        "producerAffiliation": {
+         "typeName": "producerAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       },
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Vargas, Panchito"
+        },
+        "producerAffiliation": {
+         "typeName": "producerAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Comunidad Loma Fresca"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "datasetContact",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Suárez, Lolita"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example8@providor.example"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Gómez, Pepito"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example9@providor.example"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Castro, Rosita"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example7@providor.example"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Fernández, Fulanita"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example10@providor.example"
+        }
+       },
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Martínez, Mengano"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example11@providor.example"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "distributor",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "distributorName": {
+         "typeName": "distributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Fernández, Mengano"
+        },
+        "distributorAffiliation": {
+         "typeName": "distributorAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "contributor",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Supervisor"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Martínez, Zutanita"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Data Collector"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Ortiz, Sutano"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Data Manager"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Infraestructura Institucional de Datos"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Project Leader"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Castro, Rosita"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Data Collector"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mendoza, Pedrito"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Project Member"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Suárez, Lolita"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Project Leader"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Suárez, Lolita"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "geospatial": {
+    "name": "geospatial",
+    "fields": [
+     {
+      "typeName": "geographicCoverageDescription",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Los muestreos se llevaron a cabo al interior del Santuario de Flora y Fauna Los Flamencos, en el corregimiento de Camarones, distrito de Riohacha, La Guajira, Colombia. Los diez puntos de muestreo se ubicaron sobre las lagunas costeras de \"Laguna Grande\" y \"Navío Quebrado\", los brazos que forma la desembocadura del río Camarones cuando desemboca en la laguna \"\"Navío Quebrado\"\" y un pantano de origen fluvial llamado el \"pantano de Zequiel\".</p>"
+     },
+     {
+      "typeName": "geographicBoundingBox",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "westLongitude": {
+         "typeName": "westLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-72.927"
+        },
+        "eastLongitude": {
+         "typeName": "eastLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-72.851"
+        },
+        "northLatitude": {
+         "typeName": "northLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "11.434"
+        },
+        "southLatitude": {
+         "typeName": "southLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "11.394"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "institutional": {
+    "name": "institutional",
+    "fields": [
+     {
+      "typeName": "access",
+      "multiple": false,
+      "typeClass": "compound",
+      "value": {
+       "accessType": {
+        "typeName": "accessType",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "Restricted"
+       },
+       "restrictionJustification": {
+        "typeName": "restrictionJustification",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "3. To protect the ownership and/or intellectual property rights of third parties."
+       },
+       "restrictedUntil": {
+        "typeName": "restrictedUntil",
+        "multiple": false,
+        "typeClass": "primitive",
+        "value": "2027-01-31"
+       }
+      }
+     },
+     {
+      "typeName": "project",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "projectName": {
+         "typeName": "projectName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Conexión Biocultural Convenio 184-2024 (Numeración I. Humboldt 24-303) Nodo Guajira (2025)"
+        },
+        "projectID": {
+         "typeName": "projectID",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "FPV-GUAJIRA"
+        },
+        "projectDescription": {
+         "typeName": "projectDescription",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>El proyecto busca fortalecer la efectividad en el manejo integrado del sistema de áreas protegidas y de otras áreas estratégicas para la conectividad ecológica, con el fin de configurar territorios sostenibles y resilientes frente al cambio climático en la ecorregión de La Guajira. Se enmarca en la misionalidad del Instituto Humboldt, incorporando el enfoque biocultural y respetando las dinámicas propias de los pueblos indígenas, de acuerdo con sus necesidades de conservación. Así, se contribuirá a la conformación de entornos ambientalmente saludables y resilientes. La iniciativa será gestionada ante el Fondo para la Vida y la Conservación y tendrá una duración de 12 meses.</p>"
+        },
+        "projectStudyArea": {
+         "typeName": "projectStudyArea",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Área de influencia del Santuario de Fauna y Flora Los Flamencos - FPV Guajira.</p>"
+        },
+        "projectFunding": {
+         "typeName": "projectFunding",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>FONDO PARA LA VIDA Y LA BIODIVERSIDAD, Convenio 24-303</p>"
+        }
+       },
+       {
+        "projectShortName": {
+         "typeName": "projectShortName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "FPV-GUAJIRA"
+        },
+        "projectID": {
+         "typeName": "projectID",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "24-303"
+        },
+        "projectFunding": {
+         "typeName": "projectFunding",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Convenio: 24-303</p>"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "externalReferences": {
+    "name": "externalReferences",
+    "fields": [
+     {
+      "typeName": "externalReference",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "http://i2d.humboldt.org.co/ceiba/resource.do?r=fpv-guajira_peces_flamencos"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IPT Ceiba (I2D)"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "fpv-guajira_peces_flamencos"
+        },
+        "externalReferenceNote": {
+         "typeName": "externalReferenceNote",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Migrado desde IPT Ceiba (I2D)"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "This dataset references"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>González M. A., Arenas-Castro H. (Eds). 2017. Recolección de tejidos biológicos para análisis genéticos. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Bogotá, D. C., Colombia. 33 pp.</p>"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "ISBN obra digital: 978-958-5418-18-9"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "This dataset references"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Ortega Torres H, Correa Roldán V, Hidalgo Del Águila M. (2014). Métodos de colecta, identificación y análisis de comunidades biológicas: plancton, perifiton, bentos (macroinvertebrados) y necton (peces) en aguas continentales del Perú. Universidad Nacional Mayor de San Marcos.</p>"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "ISBN: 978-612-4174-15-5"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "biologicalMetadata": {
+    "name": "biologicalMetadata",
+    "fields": [
+     {
+      "typeName": "emlShortName",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "fpv-guajira_peces_flamencos"
+     },
+     {
+      "typeName": "coreType",
+      "multiple": false,
+      "typeClass": "controlledVocabulary",
+      "value": "Occurrence"
+     },
+     {
+      "typeName": "subtype",
+      "multiple": false,
+      "typeClass": "controlledVocabulary",
+      "value": "Specimen"
+     },
+     {
+      "typeName": "taxonomicCoverageDescription",
+      "multiple": true,
+      "typeClass": "primitive",
+      "value": [
+       "<p>Los individuos colectados pertenecen a 37 especies, 32 géneros y 23 familias, distribuidas en 13 órdenes.</p>"
+      ]
+     },
+     {
+      "typeName": "taxonomicClassification",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Anchoa sp ."
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Anchoa | Sardina"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "genus"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Anchovia clupeoides"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Anchoa | Sardina"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Anchoviella elongata"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Anchoa | Sardina"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Andinoacara latifrons"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Bathygobius soportator"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Cathorops wayuu"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Bagre | Pechito"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Centropomus ensiferus"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Róbalo"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Centropomus sp."
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Róbalo"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "genus"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Centropomus undecimalis"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Róbalo"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Characidae"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sardina"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "genus"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Citharichthys spilopterus"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Creagrutus affinis"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sardina"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Ctenogobius boleosoma"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Ctenolucius hujeta"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Agujeto"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Cyprinodon variegatus"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Dormitator maculatus"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Eleotris amblyopsis"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Elops saurus"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Macabí"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Eucinostomus harengulus"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mojarra"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Eucinostomus jonesii"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mojarra"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Eucinostomus sp."
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mojarra"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Eugerres plumieri"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mojarra"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Gobiidae"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "family"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Loricariidae"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "family"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Megalops atlanticus"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Tarpon"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mugil incilis"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lisa"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mugil liza"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Lisa"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Oreochromis niloticus"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Mojarra pateada"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Poecilia sp."
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Gupi"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "genus"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Prochilodus reticulatus"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Bocachico"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Rhonciscus crocro"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Roeboides dayi"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sardina"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Scianidae"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "family"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Sicydium"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "genus"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Synbranchus marmoratus"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Anguilla"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Trachinotus falcatus"
+        },
+        "commonName": {
+         "typeName": "commonName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pámpano"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "temporalCoverage",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "temporalCoverageType": {
+         "typeName": "temporalCoverageType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Date Range"
+        },
+        "initialCalendarDate": {
+         "typeName": "initialCalendarDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2025-10-26"
+        },
+        "finalCalendarDate": {
+         "typeName": "finalCalendarDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2025-10-30"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "emlMethod",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "emlMethodStudyArea": {
+         "typeName": "emlMethodStudyArea",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Área de influencia del Santuario de Fauna y Flora Los Flamencos - FPV Guajira.</p>"
+        },
+        "emlMethodSampling": {
+         "typeName": "emlMethodSampling",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Se realizó la medición in situ de parámetros fisicoquímicos del agua en los puntos de muestreos seleccionados como temperatura del agua (C°), oxígeno disuelto (mg/L), potencial de Hidrógeno (pH) y conductividad (μS/cm), utilizando un equipo multiparámetro HI98194 marca HANNA, adicionalmente, se registraron los datos de localidad, altitud (msnm) y coordenadas geográficas para cada punto de muestreo, por medio de un GPS Garmin 64x. En cada estación se realizó la descripción cualitativa de la complejidad estructural del hábitat, cobertura del dosel, vegetación riparia, tipo de sustrato, profundidad (m) y ancho (m) de los ecosistemas acuáticos de interés. Esta descripción estuvo respaldada por fotografías de alta resolución (no inferiores a 10 Megapíxeles), las cuales documentan el aspecto arriba y aguas abajo de cada ecosistema acuatico muestreado. La información esta dispuesta en el formato de campo de la Colección de Peces de Agua Dulce del Instituto Humboldt.</p>"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "emlMethodStep",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "emlMethodStepNumber": {
+         "typeName": "emlMethodStepNumber",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "1"
+        },
+        "emlMethodStepDescription": {
+         "typeName": "emlMethodStepDescription",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>La captura de peces se realizó mediante la combinación de dos artes de pesca i) equipo de electropesca SAMUS – 725 MP, este método de colecta está condicionado por la conductividad del agua y se utilizó en arroyos con flujo constante del agua y efectuando a contracorriente (aguas arriba), en un transecto lineal de 100 m, respaldado por una red de arrastre operada por dos personas</p>"
+        }
+       },
+       {
+        "emlMethodStepNumber": {
+         "typeName": "emlMethodStepNumber",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2"
+        },
+        "emlMethodStepDescription": {
+         "typeName": "emlMethodStepDescription",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>ii) arrastres, con una red de 4 m de longitud por 1.2 m de alto y 3 mm de abertura de malla, realizando arrastres en márgenes con pendiente leve.</p>"
+        }
+       },
+       {
+        "emlMethodStepNumber": {
+         "typeName": "emlMethodStepNumber",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "3"
+        },
+        "emlMethodStepDescription": {
+         "typeName": "emlMethodStepDescription",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Los peces capturados fueron anestesiados con Eugenol al 1%, siguiendo el protocolo propuesto por Ortega Torres et al., 2014,</p>"
+        }
+       },
+       {
+        "emlMethodStepNumber": {
+         "typeName": "emlMethodStepNumber",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "4"
+        },
+        "emlMethodStepDescription": {
+         "typeName": "emlMethodStepDescription",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Luego se hizo el registro fotográfico de los animales en vivo y se realizó la selección de ejemplares por especie para la toma de muestras de tejidos siguiendo a González &amp; Arenas-Castro (2017), para posteriormente ser fijados en formol al 10%.</p>"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "collectionData",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "collectionName": {
+         "typeName": "collectionName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Colección de Peces de Agua Dulce"
+        },
+        "parentCollectionIdentifier": {
+         "typeName": "parentCollectionIdentifier",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IAvH-P"
+        },
+        "collectionIdentifier": {
+         "typeName": "collectionIdentifier",
+         "multiple": true,
+         "typeClass": "primitive",
+         "value": [
+          "https://scientific-collections.gbif.org/collection/f707aa14-d87b-4fec-a081-28f3e4ec6a6f"
+         ]
+        }
+       },
+       {
+        "collectionName": {
+         "typeName": "collectionName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Colección de Peces de Agua Dulce"
+        },
+        "parentCollectionIdentifier": {
+         "typeName": "parentCollectionIdentifier",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IAvH-P"
+        },
+        "collectionIdentifier": {
+         "typeName": "collectionIdentifier",
+         "multiple": true,
+         "typeClass": "primitive",
+         "value": [
+          "Registro Nacional de Colecciones Biológicas: 003"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "specimenPreservationMethod",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Alcohol"
+      ]
+     }
+    ]
+   }
+  },
+  "files": [
+   {
+    "label": "occurrence.tab",
+    "restricted": false,
+    "description": "Darwin Core Archive, core: http://rs.tdwg.org/dwc/terms/Occurrence",
+    "categories": [
+     "Data"
+    ],
+    "dataFile": {
+     "id": 5021,
+     "filename": "occurrence.tab",
+     "contentType": "text/tab-separated-values",
+     "originalFileFormat": "text/tab-separated-values",
+     "originalFileName": "occurrence.tsv",
+     "originalFileSize": 206464,
+     "md5": "01d0ab71c3257d3394d54d10b90a5b54"
+    }
+   }
+  ]
+ }
+}

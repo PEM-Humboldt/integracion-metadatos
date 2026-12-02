@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:dc="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" packageId="https://doi.org/10.5072/FK2/DWCA1" system="http://gbif.org" scope="system" xml:lang="spa" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd">
+  <dataset>
+    <alternateIdentifier>https://doi.org/10.5072/FK2/DWCA1</alternateIdentifier>
+    <title xml:lang="spa">Lista preliminar de especies de escarabajos coprófagos del género Deltochilum endémicos y/o de distribución restringida en Colombia</title>
+    <creator>
+      <individualName>
+        <givenName>Pepito</givenName>
+        <surName>Pérez</surName>
+      </individualName>
+      <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    </creator>
+    <metadataProvider>
+      <individualName>
+        <givenName>Pepito</givenName>
+        <surName>Pérez</surName>
+      </individualName>
+      <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+    </metadataProvider>
+    <associatedParty>
+      <organizationName>Infraestructura Institucional de Datos</organizationName>
+      <role>custodianSteward</role>
+    </associatedParty>
+    <pubDate>2027-01-15</pubDate>
+    <language>spa</language>
+    <abstract>
+      <para>I2D-BIO_2026_081. Lista de especies del género Deltochilum a ser estudiadas en el marco del proyecto: Riesgo de extinción de escarabajos coprófagos (Coleoptera: Scarabaeidae: Scarabaeinae) endémicos y/o de distribución restringida del género Deltochilum en Colombia: revisión taxonómica y su conocimiento aplicado a la conservación. Proyecto financiado por Minciencias (Ministerio de Ciencia, Tecnología e Innovación, Fondo Francisco José de Caldas, Convocatoria N.º 934 de 2023 - N.º 112721-067-2024. Producto 2 del contrato No. 24-24-111-182PS entre El Instituto De Investigación De Recursos Biológicos Alexander Von Humboldt y Pepito Pérez.</para>
+      <para>Se seleccionaron 41 posibles taxones, de los cuales 12 son especies válidas, dos sinónimos y 27 morfoespecies de los grupos femorale, plebejum, genieri y aequinoctiale. Estos grupos se realizarán las revisiones taxonómicas con la descripción de especies nuevas. Estas especies fueron seleccionadas con base en la literatura disponible (González et al. 2009; González-Alvarado &amp; Vaz-de Mello, 2014; González-Alvarado &amp; Vaz-de Mello, 2021) e información personal no publicada.</para>
+    </abstract>
+    <keywordSet>
+      <keyword>Checklist</keyword>
+      <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+    </keywordSet>
+    <keywordSet>
+      <keyword>Inventorythematic</keyword>
+      <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>Esta obra está bajo una licencia <ulink url="https://creativecommons.org/licenses/by-nc/4.0/"><citetitle>CC BY-NC 4.0</citetitle></ulink>.</para>
+    </intellectualRights>
+    <licensed>
+      <licenseName>CC BY-NC 4.0</licenseName>
+      <url>https://creativecommons.org/licenses/by-nc/4.0/</url>
+    </licensed>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Colombia, Ecuador, Panamá y Venezuela</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-180</westBoundingCoordinate>
+          <eastBoundingCoordinate>180</eastBoundingCoordinate>
+          <northBoundingCoordinate>90</northBoundingCoordinate>
+          <southBoundingCoordinate>-90</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <taxonomicCoverage>
+        <generalTaxonomicCoverage>Especies y morfoespecies del género Deltochilum.</generalTaxonomicCoverage>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>Deltochilum</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum molanoi</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum hypponum</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum luederwaldti</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum cristinae</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum loperaae</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum eurymedon</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum lonciceps</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum abdominale</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum plebejum</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum aequinoctiale</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum erodioides</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum pretiosum</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum haroldi</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Deltochilum gigante</taxonRankValue>
+        </taxonomicClassification>
+      </taxonomicCoverage>
+    </coverage>
+    <purpose>
+      <para>Recopilar lista de especies del género Deltochilum que cuenten con distribución restringida y/o endémicas de Colombia y países vecinos. Incluyendo las posibles nuevas especies. La lista se basó en previas revisiones de colecciones biológicas y en datos no publicados (observación personal).</para>
+    </purpose>
+    <introduction>
+      <para>Con base en la experiencia (observación personal) y visitas previas a colecciones biológicas se compiló listado de especies con distribución restringida tanto descritas como no descritas. Con el fin de realizar las revisiones taxonómicas y evaluar el riesgo de extinción de esas especies.</para>
+    </introduction>
+    <acknowledgements>
+      <para>Este trabajo cuenta con el apoyo de Minciencias (Ministerio de Ciencia, Tecnología e Innovación, Fondo Francisco José de Caldas, Convocatoria N.º 934 de 2023 - N.º 112721-067-2024 - “Riesgo de extinción de escarabajos coprófagos (Coleoptera: Scarabaeidae: Scarabaeinae) endémicos y/o de distribución restringida del género Deltochilum en Colombia: revisión taxonómica y su conocimiento aplicado a la conservación”), con el apoyo del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (Postdoctoral research).</para>
+    </acknowledgements>
+    <contact>
+      <individualName>
+        <givenName>Fulanita</givenName>
+        <surName>Gómez</surName>
+      </individualName>
+      <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+      <electronicMailAddress>example2@providor.example</electronicMailAddress>
+    </contact>
+    <methods>
+      <methodStep>
+        <description>
+          <para>Se seleccionaron 41 posibles taxones, de los cuales 12 son especies válidas, dos sinónimos y 27 morfoespecies de los grupos femorale, plebejum, genieri y aequinoctiale. Estos grupos se realizarán las revisiones taxonómicas con la descripción de especies nuevas. Estas especies fueron seleccionadas con base en la literatura disponible (González et al. 2009; González-Alvarado &amp; Vaz-de Mello, 2014; González-Alvarado &amp; Vaz-de Mello, 2021) e información personal no publicada.</para>
+        </description>
+      </methodStep>
+      <sampling>
+        <studyExtent>
+          <description>
+            <para>Colombia, Ecuador, Panamá y Venezuela</para>
+          </description>
+        </studyExtent>
+        <samplingDescription>
+          <para>Datos recopilados de colecciones biológicas.</para>
+        </samplingDescription>
+      </sampling>
+    </methods>
+    <project id="ESCARABAJOS-COPROFAGOS">
+      <title>Riesgo de extinción de escarabajos coprófagos (Coleoptera: Scarabaeidae: Scarabaeinae) endémicos y/o de distribución restringida del género Deltochilum en Colombia: revisión taxonómica y su conocimiento aplicado a la conservación</title>
+      <personnel>
+        <individualName>
+          <givenName>Pepito</givenName>
+          <surName>Pérez</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Fulanita</givenName>
+          <surName>Gómez</surName>
+        </individualName>
+        <role>reviewer</role>
+      </personnel>
+      <abstract>
+        <para>Conocer el riesgo de extinción de especies de escarabajos coprófagos del género Deltochilum distribuidas en tres regiones colombianas con altos índices de deforestación, con base en los datos obtenidos de la revisión taxonómica de cuatro grupos de especies reconocidos por contener especies nuevas, endémicas y de alto valor de conservación.</para>
+      </abstract>
+      <funding>
+        <para>Este trabajo cuenta con el apoyo de Minciencias (Ministerio de Ciencia, Tecnología e Innovación, Fondo Francisco José de Caldas, Convocatoria N.º 934 de 2023 - N.º 112721-067-2024 - “Riesgo de extinción de escarabajos coprófagos (Coleoptera: Scarabaeidae: Scarabaeinae) endémicos y/o de distribución restringida del género Deltochilum en Colombia: revisión taxonómica y su conocimiento aplicado a la conservación”), con el apoyo del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (investigación posdoctoral). Contrato 24-24-111-182PS entre el Instituto de Investigación de Recursos Biológicos Alexander von Humboldt y Pepito Pérez.</para>
+      </funding>
+      <studyAreaDescription>
+        <descriptor name="generic" citableClassificationSystem="false">
+          <descriptorValue>Colombia, Ecuador, Venezuela, Panamá.</descriptorValue>
+        </descriptor>
+      </studyAreaDescription>
+      <designDescription>
+        <description>
+          <para>Revisión taxonómica de cuatro grupos de especies: femorale, plebejum, genieri y aequinoctiale. Las evaluaciones de riesgo de extinción se basarán en el criterio B, debido a la escasa información sobre los demás criterios. El criterio B se basa en métricas sobre la distribución geográfica de las especies. Siguiendo el criterio B (UICN 2019) para cada una de las especies se calcularán los parámetros de Área de ocupación (AOO), Extensión de presencia (EOO), Número de presencias únicas, Subpoblaciones y Localidades. La EOO se medirá utilizando un polígono convexo mínimo, el polígono más pequeño en el que ningún ángulo supera los 180 grados y que contiene todos los sitios de ocurrencia. La AOO se medirá calculando el área acumulada de celdas de cuadrícula de 2 km × 2 km ocupadas por la especie en toda su área de distribución. Las Subpoblaciones se considerarán como los registros únicos que superan un radio de 5 km y las localidades se considerarán como los registros únicos que superan un radio de 10 km. Las métricas correponderán al Criterio B de UICN, calculados con el paquete “conR” (Dauby et al. 2017).</para>
+        </description>
+      </designDescription>
+    </project>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <gbif>
+        <dateStamp>2027-01-15T10:00:00Z</dateStamp>
+        <hierarchyLevel>dataset</hierarchyLevel>
+        <citation identifier="https://doi.org/10.5072/FK2/DWCA1">Pérez P (2027). Lista preliminar de especies de escarabajos coprófagos del género Deltochilum endémicos y/o de distribución restringida en Colombia. Catálogo de Datos de la I2D. https://doi.org/10.5072/FK2/DWCA1</citation>
+        <bibliography>
+          <citation identifier="https://doi.org/10.1002/ece3.3704">Dauby G., Stévart T., Droissart V., Cosiaux A., Deblauwe V., Simo-Droissart M., Sosef MSM., Lowry II P., Schatz G., Gereau R., Couvreur T. (2017) ConR: An R package to assist large-scale multispecies preliminary conservation assessments using distribution data. Ecology and Evolution , 7, 11292– 11303.</citation>
+          <citation identifier="https://doi.org/10.25100/socolen.v35i2.9228">González FA, Molano F, Medina CA. (2009). Los subgéneros Calhyboma, Hybomidium y Telhyboma (Coleoptera: Scarabaeidae: Scarabaeinae: Deltochilum) en Colombia. Revista Colombiana de Entomología. 35(2):253–274.</citation>
+          <citation identifier="https://doi.org/10.1080/00379271.2014.989178">Pérez P, Vaz-de-Mello FZ. (2014) Taxonomic review of the subgenus Hybomidium Shipp 1897 (Coleoptera: Scarabaeidae: Scarabaeinae: Deltochilum). Ann la Société Entomol Fr. 50: 431–476.</citation>
+          <citation identifier="https://doi.org/10.1371/journal.pone.0244657">González-Alvarado, A.; Vaz-de-Mello, F.Z. Towards a comprehensive taxonomic revision of the Neotropical dung beetle subgenus Deltochilum (Deltohyboma) Lane, 1946 (Coleoptera: Scarabaeidae: Scarabaeinae): Division into species-groups. PLoS ONE 2021, 16, e0244657</citation>
+        </bibliography>
+      </gbif>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

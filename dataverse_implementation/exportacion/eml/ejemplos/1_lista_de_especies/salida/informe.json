@@ -1,0 +1,21 @@
+{
+ "archivo": "ejemplos/1_lista_de_especies/salida/dwca.zip",
+ "para_el_ipt": {
+  "nombre_corto": "escarabajos_deltochilum_lista",
+  "tipo": "Checklist",
+  "subtipo": "Thematic inventory"
+ },
+ "archivos": {
+  "taxon.txt": {
+   "papel": "core",
+   "rowType": "http://rs.tdwg.org/dwc/terms/Taxon",
+   "filas": 16
+  },
+  "distribution.txt": {
+   "papel": "extension",
+   "rowType": "http://rs.gbif.org/terms/1.0/Distribution",
+   "filas": 16
+  }
+ },
+ "avisos": []
+}
