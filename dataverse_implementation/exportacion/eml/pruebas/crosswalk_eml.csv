@@ -1,0 +1,168 @@
+block,field,parent,eml_source,export_eml,export_note
+citation,title,,dataset/title,directo,
+citation,subtitle,,,no aplica,Sin fuente: nada que exportar.
+citation,alternativeTitle,,dataset/shortName,directo,→ dataset/shortName (EML 2.2.0).
+citation,alternativeURL,,,regenerado por el IPT,El IPT escribe su propia URL del recurso en alternateIdentifier.
+citation,otherIdAgency,otherId,@packageId,regenerado por el IPT,El IPT construye el packageId.
+citation,otherIdValue,otherId,@packageId,regenerado por el IPT,El IPT construye el packageId.
+citation,authorName,author,additionalMetadata/metadata/gbif/citation,parcial,Los nombres vuelven al texto de la cita; el resto de la cita escrita a mano depende de la decisión sobre ese texto.
+citation,authorAffiliation,author,,no aplica,Sin valor en la migración.
+citation,authorIdentifierScheme,author,,no aplica,Sin valor en la migración.
+citation,authorIdentifier,author,,no aplica,Sin valor en la migración.
+citation,datasetContactName,datasetContact,"dataset/contact/individualName/givenName
+dataset/contact/individualName/surName
+dataset/associatedParty/individualName/givenName
+dataset/associatedParty/individualName/surName
+dataset/associatedParty/organizationName
+dataset/associatedParty/role",parcial,"Dirección, teléfono, cargo y onlineUrl no tienen destino; los pointOfContact de associatedParty se exportarían como contact."
+citation,datasetContactAffiliation,datasetContact,dataset/contact/organizationName,parcial,Se exporta la organización normalizada.
+citation,datasetContactEmail,datasetContact,"dataset/contact/electronicMailAddress
+dataset/associatedParty/electronicMailAddress",directo,Salvo el correo de respaldo: los 23 contactos con i2d@humboldt.org.co no tenían correo en el EML original.
+citation,dsDescriptionValue,dsDescription,dataset/abstract/para,con regla,"→ dataset/abstract. <p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+citation,dsDescriptionDate,dsDescription,dataset/pubDate,regenerado por el IPT,El IPT escribe pubDate al publicar.
+citation,subject,,,no aplica,Sin fuente: nada que exportar.
+citation,keywordValue,keyword,dataset/keywordSet/keyword,parcial,Se exporta una palabra por valor: el texto original con separadores (16 valores en las últimas versiones) no se recupera. Los valores GBIF vuelven a su conjunto por keywordVocabulary.
+citation,keywordTermURI,keyword,,no aplica,Sin fuente: nada que exportar.
+citation,keywordVocabulary,keyword,dataset/keywordSet/keywordThesaurus,con regla,Las palabras se agrupan por tesauro en keywordSet; los tesauros de relleno (N/A…) no se recuperan.
+citation,keywordVocabularyURI,keyword,dataset/keywordSet/keywordThesaurus,con regla,Se añade al texto del tesauro.
+citation,topicClassValue,topicClassification,,no aplica,Sin fuente: nada que exportar.
+citation,topicClassVocab,topicClassification,,no aplica,Sin fuente: nada que exportar.
+citation,topicClassVocabURI,topicClassification,,no aplica,Sin fuente: nada que exportar.
+citation,publicationRelationType,publication,,no aplica,Sin fuente: nada que exportar.
+citation,publicationCitation,publication,,no aplica,Sin fuente: nada que exportar.
+citation,publicationIDType,publication,,no aplica,Sin fuente: nada que exportar.
+citation,publicationIDNumber,publication,,no aplica,Sin fuente: nada que exportar.
+citation,publicationURL,publication,,no aplica,Sin fuente: nada que exportar.
+citation,notesText,,dataset/additionalInfo/para,directo,→ dataset/additionalInfo. Las unidades curatoriales (jgtiCuratorialUnit) no se reconstruyen (decisión del 05/11/2026; archivo externo).
+citation,language,,dataset/language,con regla,Valor del vocabulario → código ISO 639-2 por la columna identifier.
+citation,producerName,producer,"dataset/creator/individualName/givenName
+dataset/creator/individualName/surName
+dataset/creator/organizationName
+dataset/associatedParty/individualName/givenName
+dataset/associatedParty/individualName/surName
+dataset/associatedParty/organizationName
+dataset/associatedParty/role
+dataset/project/personnel/individualName/givenName
+dataset/project/personnel/individualName/surName
+dataset/project/personnel/role",parcial,→ creator. Los associatedParty y personnel con rol author se exportarían también como creator: el elemento original no vuelve.
+citation,producerAffiliation,producer,,con regla,→ organizationName del creator.
+citation,producerAbbreviation,producer,,no aplica,Sin fuente: nada que exportar.
+citation,producerURL,producer,,no aplica,Sin fuente: nada que exportar.
+citation,producerLogoURL,producer,,no aplica,Sin fuente: nada que exportar.
+citation,productionDate,,,regenerado por el IPT,dateStamp lo escribe el IPT.
+citation,productionPlace,,,no aplica,Sin fuente: nada que exportar.
+citation,contributorType,contributor,"dataset/associatedParty/role
+dataset/project/personnel/role",parcial,"Varios roles van al mismo tipo (curator y processor → Data Curator; user, publisher, distributor, programmer y associatedParty sin rol → Related Person): el rol original no vuelve. Project Member → project/personnel (sin rol)."
+citation,contributorName,contributor,"dataset/associatedParty/individualName/surName
+dataset/associatedParty/organizationName
+dataset/project/personnel/individualName/surName",con regla,→ associatedParty o project/personnel según el tipo.
+citation,grantNumberAgency,grantNumber,,no aplica,Sin fuente: nada que exportar.
+citation,grantNumberValue,grantNumber,,no aplica,Sin fuente: nada que exportar.
+citation,distributorName,distributor,"dataset/metadataProvider/individualName/givenName
+dataset/metadataProvider/individualName/surName
+dataset/metadataProvider/organizationName
+dataset/associatedParty/individualName/givenName
+dataset/associatedParty/individualName/surName
+dataset/associatedParty/organizationName
+dataset/associatedParty/role
+dataset/project/personnel/individualName/givenName
+dataset/project/personnel/individualName/surName
+dataset/project/personnel/role",parcial,→ metadataProvider; los que tenían el rol metadataProvider en associatedParty o personnel no se distinguen.
+citation,distributorAffiliation,distributor,,con regla,→ organizationName del metadataProvider.
+citation,distributorAbbreviation,distributor,,no aplica,Sin fuente: nada que exportar.
+citation,distributorURL,distributor,,no aplica,Sin fuente: nada que exportar.
+citation,distributorLogoURL,distributor,,no aplica,Sin fuente: nada que exportar.
+citation,distributionDate,,dataset/pubDate,regenerado por el IPT,El IPT escribe pubDate al publicar.
+citation,depositor,,,no aplica,Sin fuente: nada que exportar.
+citation,dateOfDeposit,,,no aplica,Sin fuente: nada que exportar.
+citation,timePeriodCoveredStart,timePeriodCovered,,no aplica,Duplicado: la exportación usa biologicalMetadata/temporalCoverage.
+citation,timePeriodCoveredEnd,timePeriodCovered,,no aplica,Duplicado: la exportación usa biologicalMetadata/temporalCoverage.
+citation,dateOfCollectionStart,dateOfCollection,,no aplica,Sin fuente: nada que exportar.
+citation,dateOfCollectionEnd,dateOfCollection,,no aplica,Sin fuente: nada que exportar.
+citation,kindOfData,,,no aplica,Duplicado: la exportación usa biologicalMetadata/coreType.
+citation,seriesName,series,,no aplica,Sin fuente: nada que exportar.
+citation,seriesInformation,series,,no aplica,Sin fuente: nada que exportar.
+citation,softwareName,software,,no aplica,Sin fuente: nada que exportar.
+citation,softwareVersion,software,,no aplica,Sin fuente: nada que exportar.
+citation,relatedMaterial,,,no aplica,Sin fuente: nada que exportar.
+citation,relatedDatasets,,,no aplica,Sin fuente: nada que exportar.
+citation,otherReferences,,,no aplica,Sin fuente: nada que exportar.
+citation,dataSources,,,no aplica,Sin fuente: nada que exportar.
+citation,originOfSources,,,no aplica,Sin fuente: nada que exportar.
+citation,characteristicOfSources,,,no aplica,Sin fuente: nada que exportar.
+citation,accessToSources,,,no aplica,Sin fuente: nada que exportar.
+geospatial,country,geographicCoverage,,no aplica,EML no tiene país; la exportación usa geographicCoverageDescription.
+geospatial,state,geographicCoverage,,no aplica,Derivado de geographicDescription; la exportación usa geographicCoverageDescription.
+geospatial,city,geographicCoverage,,no aplica,Sin fuente: nada que exportar.
+geospatial,otherGeographicCoverage,geographicCoverage,,no aplica,Sin fuente: nada que exportar.
+geospatial,geographicCoverageDescription,,dataset/coverage/geographicCoverage/geographicDescription,directo,→ geographicCoverage/geographicDescription.
+geospatial,geographicUnit,,,no aplica,Sin fuente: nada que exportar.
+geospatial,westLongitude,geographicBoundingBox,dataset/coverage/geographicCoverage/boundingCoordinates/westBoundingCoordinate,directo,"Se exportan los valores corregidos, si se corrigen."
+geospatial,eastLongitude,geographicBoundingBox,dataset/coverage/geographicCoverage/boundingCoordinates/eastBoundingCoordinate,directo,"Se exportan los valores corregidos, si se corrigen."
+geospatial,northLatitude,geographicBoundingBox,dataset/coverage/geographicCoverage/boundingCoordinates/northBoundingCoordinate,directo,"Se exportan los valores corregidos, si se corrigen."
+geospatial,southLatitude,geographicBoundingBox,dataset/coverage/geographicCoverage/boundingCoordinates/southBoundingCoordinate,directo,"Se exportan los valores corregidos, si se corrigen."
+geospatial,minimumAltitude,altitudeRange,,no aplica,Sin fuente: nada que exportar.
+geospatial,maximumAltitude,altitudeRange,,no aplica,Sin fuente: nada que exportar.
+geospatial,wkt,,,no aplica,Sin fuente: nada que exportar.
+institutional,projectName,project,dataset/project/title,directo,→ project/title.
+institutional,projectShortName,project,,no aplica,EML no tiene nombre corto del proyecto.
+institutional,projectID,project,dataset/project/@id,directo,→ project/@id.
+institutional,projectDescription,project,dataset/project/abstract/para,con regla,"→ project/abstract. <p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+institutional,projectDesignDescription,project,dataset/project/designDescription/description/para,con regla,"→ project/designDescription/description. <p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+institutional,projectStudyArea,project,dataset/project/studyAreaDescription/descriptor/descriptorValue,directo,→ project/studyAreaDescription/descriptor/descriptorValue.
+institutional,projectFunding,project,"dataset/project/funding/para
+dataset/project/award/funderName
+dataset/project/award/funderIdentifier
+dataset/project/award/awardNumber
+dataset/project/award/title
+dataset/project/award/awardUrl",con regla,→ project/funding. El award de EML 2.2.0 se reconstruye leyendo las etiquetas fijas («Financiador: …; Número: …»). project/relatedProject no se reconstruye (decisión del 05/11/2026).
+institutional,contractCode,contractor,dataset/project/funding/para,no aplica,"Derivado del texto de financiación, que sigue entero en projectFunding."
+institutional,contractorName,contractor,"dataset/associatedParty/positionName
+dataset/contact/positionName
+dataset/creator/positionName
+dataset/metadataProvider/positionName",no aplica,El cargo sigue en positionName del EML; contractor no se exporta.
+institutional,accessType,access,dataset/intellectualRights/para,con regla,→ dataset/intellectualRights: el texto de la categoría (con la licencia CC BY-NC 4.0 para el acceso abierto).
+institutional,restrictionJustification,access,,no aplica,EML no tiene justificación de la restricción.
+institutional,localCommunityParticipation,access,,no aplica,Sin fuente: nada que exportar.
+institutional,altered,access,,no aplica,Sin fuente: nada que exportar.
+institutional,restrictedUntil,access,,no aplica,Fuera del EML: el IPT no tiene fecha de fin de restricción.
+institutional,acknowledgement,,dataset/acknowledgements/para,con regla,"→ dataset/acknowledgements (EML 2.2.0). <p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+externalReferences,externalReferenceType,externalReference,additionalMetadata/metadata/gbif/bibliography/citation,con regla,«This dataset references» → una gbif/bibliography/citation; las copias no se exportan.
+externalReferences,citationText,externalReference,additionalMetadata/metadata/gbif/bibliography/citation,con regla,→ texto de gbif/bibliography/citation.
+externalReferences,externalReferenceURL,externalReference,additionalMetadata/metadata/gbif/bibliography/citation/@identifier,con regla,→ @identifier de la cita bibliográfica.
+externalReferences,externalReferenceDOI,externalReference,additionalMetadata/metadata/gbif/bibliography/citation/@identifier,con regla,Bibliografía: → @identifier como https://doi.org/<DOI>; copias: no se exportan.
+externalReferences,externalReferenceOtherId,externalReference,additionalMetadata/metadata/gbif/bibliography/citation/@identifier,no aplica,Sin fuente: nada que exportar.
+externalReferences,externalReferenceNote,externalReference,,no aplica,Sin fuente: nada que exportar.
+externalReferences,externalEncoding,externalReference,,regenerado por el IPT,El IPT escribe physical/* al publicar.
+externalReferences,externalFileFormat,externalReference,,regenerado por el IPT,El IPT escribe physical/* al publicar.
+externalReferences,externalFileFormatVersion,externalReference,,regenerado por el IPT,El IPT escribe physical/* al publicar.
+LocalContextsCVoc,LCProjectUrl,,,no aplica,Sin fuente: nada que exportar.
+biologicalMetadata,emlShortName,,,directo,"Nombre corto del recurso en el IPT (carpeta y URL), no un elemento del EML."
+biologicalMetadata,coreType,,,con regla,Valor del vocabulario → tipo del recurso en el IPT y palabra clave del vocabulario GBIF.
+biologicalMetadata,subtype,,,con regla,Valor del vocabulario → subtipo del recurso y palabra clave GBIF.
+biologicalMetadata,purpose,,"dataset/purpose/para
+dataset/purpose",con regla,"→ dataset/purpose. <p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+biologicalMetadata,introduction,,dataset/introduction/para,con regla,"→ dataset/introduction (EML 2.2.0). <p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+biologicalMetadata,gettingStarted,,"dataset/gettingStarted/para
+dataset/gettingStarted",con regla,"→ dataset/gettingStarted (EML 2.2.0). <p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+biologicalMetadata,taxonomicCoverageDescription,,dataset/coverage/taxonomicCoverage/generalTaxonomicCoverage,parcial,"Con varias coberturas taxonómicas (53 últimas versiones de la copia nueva), Dataverse no guarda qué taxones van con qué descripción."
+biologicalMetadata,taxonRankName,taxonomicClassification,dataset/coverage/taxonomicCoverage/taxonomicClassification/taxonRankName,con regla,Valor del vocabulario normalizado (familia → family); no se recupera la grafía original.
+biologicalMetadata,taxonRankValue,taxonomicClassification,dataset/coverage/taxonomicCoverage/taxonomicClassification/taxonRankValue,directo,
+biologicalMetadata,commonName,taxonomicClassification,dataset/coverage/taxonomicCoverage/taxonomicClassification/commonName,directo,
+biologicalMetadata,taxonId,taxonomicClassification,,no aplica,Sin fuente: nada que exportar.
+biologicalMetadata,temporalCoverageType,temporalCoverage,,con regla,"Decide el elemento: singleDateTime, rangeOfDates o gbif/formationPeriod."
+biologicalMetadata,simpleCalendarDate,temporalCoverage,dataset/coverage/temporalCoverage/singleDateTime/calendarDate,directo,Pendiente de saber si Dataverse acepta fechas de solo año.
+biologicalMetadata,initialCalendarDate,temporalCoverage,dataset/coverage/temporalCoverage/rangeOfDates/beginDate/calendarDate,directo,Pendiente de saber si Dataverse acepta fechas de solo año.
+biologicalMetadata,finalCalendarDate,temporalCoverage,dataset/coverage/temporalCoverage/rangeOfDates/endDate/calendarDate,directo,Pendiente de saber si Dataverse acepta fechas de solo año.
+biologicalMetadata,formationPeriod,temporalCoverage,additionalMetadata/metadata/gbif/formationPeriod,directo,→ gbif/formationPeriod.
+biologicalMetadata,emlMethodStudyArea,emlMethod,dataset/methods/sampling/studyExtent/description/para,con regla,"<p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+biologicalMetadata,emlMethodSampling,emlMethod,dataset/methods/sampling/samplingDescription/para,con regla,"<p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+biologicalMetadata,emlMethodQualityControl,emlMethod,dataset/methods/qualityControl/description/para,con regla,"<p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+biologicalMetadata,emlMethodStepNumber,emlMethodStep,,con regla,Da el orden de los methodStep.
+biologicalMetadata,emlMethodStepDescription,emlMethodStep,dataset/methods/methodStep/description/para,con regla,"<p> → <para>, <em> → <emphasis>, <a> → <ulink>."
+biologicalMetadata,collectionName,collectionData,additionalMetadata/metadata/gbif/collection/collectionName,con regla,Se exporta el valor normalizado (mapping/collections.csv).
+biologicalMetadata,parentCollectionIdentifier,collectionData,additionalMetadata/metadata/gbif/collection/parentCollectionIdentifier,directo,
+biologicalMetadata,collectionIdentifier,collectionData,additionalMetadata/metadata/gbif/collection/collectionIdentifier,con regla,Se exporta el valor normalizado.
+biologicalMetadata,collectionCode,collectionData,additionalMetadata/metadata/gbif/collection/collectionIdentifier,con regla,Se exporta el valor normalizado.
+biologicalMetadata,specimenPreservationMethod,,additionalMetadata/metadata/gbif/specimenPreservationMethod,con regla,Valor del vocabulario → código GBIF por la columna identifier.
+biologicalMetadata,biologicalBiases,,,no aplica,Sin fuente: nada que exportar.

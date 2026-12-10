@@ -1,0 +1,939 @@
+{
+ "id": 3001,
+ "identifier": "FK2/DWCA1",
+ "persistentUrl": "https://doi.org/10.5072/FK2/DWCA1",
+ "protocol": "doi",
+ "authority": "10.5072",
+ "separator": "/",
+ "publisher": "Catálogo de Datos de la I2D",
+ "publicationDate": "2027-01-15",
+ "metadataLanguage": "es",
+ "datasetVersion": {
+  "id": 4001,
+  "versionNumber": 1,
+  "versionMinorNumber": 0,
+  "versionState": "RELEASED",
+  "lastUpdateTime": "2027-01-15T10:00:00Z",
+  "releaseTime": "2027-01-15T10:00:00Z",
+  "createTime": "2027-01-10T09:00:00Z",
+  "license": {
+   "name": "CC BY-NC 4.0",
+   "uri": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "metadataBlocks": {
+   "citation": {
+    "name": "citation",
+    "fields": [
+     {
+      "typeName": "title",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "Lista preliminar de especies de escarabajos coprófagos del género Deltochilum endémicos y/o de distribución restringida en Colombia"
+     },
+     {
+      "typeName": "otherId",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "otherIdAgency": {
+         "typeName": "otherIdAgency",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IPT Ceiba (I2D)"
+        },
+        "otherIdValue": {
+         "typeName": "otherIdValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "https://i2d.humboldt.org.co/ceiba/resource?id=escarabajos_deltochilum_lista/v1.1"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "dsDescription",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "dsDescriptionValue": {
+         "typeName": "dsDescriptionValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>I2D-BIO_2026_081. Lista de especies del género Deltochilum a ser estudiadas en el marco del proyecto: Riesgo de extinción de escarabajos coprófagos (Coleoptera: Scarabaeidae: Scarabaeinae) endémicos y/o de distribución restringida del género Deltochilum en Colombia: revisión taxonómica y su conocimiento aplicado a la conservación. Proyecto financiado por Minciencias (Ministerio de Ciencia, Tecnología e Innovación, Fondo Francisco José de Caldas, Convocatoria N.º 934 de 2023 - N.º 112721-067-2024. Producto 2 del contrato No. 24-24-111-182PS entre El Instituto De Investigación De Recursos Biológicos Alexander Von Humboldt y Pepito Pérez.</p><p>Se seleccionaron 41 posibles taxones, de los cuales 12 son especies válidas, dos sinónimos y 27 morfoespecies de los grupos femorale, plebejum, genieri y aequinoctiale. Estos grupos se realizarán las revisiones taxonómicas con la descripción de especies nuevas. Estas especies fueron seleccionadas con base en la literatura disponible (González et al. 2009; González-Alvarado &amp; Vaz-de Mello, 2014; González-Alvarado &amp; Vaz-de Mello, 2021) e información personal no publicada.</p>"
+        },
+        "dsDescriptionDate": {
+         "typeName": "dsDescriptionDate",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "2026-10-14"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "subject",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Earth and Environmental Sciences"
+      ]
+     },
+     {
+      "typeName": "keyword",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Checklist"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "GBIF Dataset Type Vocabulary"
+        },
+        "keywordVocabularyURI": {
+         "typeName": "keywordVocabularyURI",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml"
+        }
+       },
+       {
+        "keywordValue": {
+         "typeName": "keywordValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Inventorythematic"
+        },
+        "keywordVocabulary": {
+         "typeName": "keywordVocabulary",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "GBIF Dataset Subtype Vocabulary"
+        },
+        "keywordVocabularyURI": {
+         "typeName": "keywordVocabularyURI",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "language",
+      "multiple": true,
+      "typeClass": "controlledVocabulary",
+      "value": [
+       "Spanish, Castilian"
+      ]
+     },
+     {
+      "typeName": "distributionDate",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "2026-10-14"
+     },
+     {
+      "typeName": "author",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "authorName": {
+         "typeName": "authorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pérez P"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "producer",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "producerName": {
+         "typeName": "producerName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pérez, Pepito"
+        },
+        "producerAffiliation": {
+         "typeName": "producerAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "datasetContact",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "datasetContactName": {
+         "typeName": "datasetContactName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Gómez, Fulanita"
+        },
+        "datasetContactAffiliation": {
+         "typeName": "datasetContactAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        },
+        "datasetContactEmail": {
+         "typeName": "datasetContactEmail",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "example2@providor.example"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "distributor",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "distributorName": {
+         "typeName": "distributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pérez, Pepito"
+        },
+        "distributorAffiliation": {
+         "typeName": "distributorAffiliation",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Instituto de Investigación de Recursos Biológicos Alexander von Humboldt"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "contributor",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Data Manager"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Infraestructura Institucional de Datos"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Project Member"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pérez, Pepito"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Project Leader"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pérez, Pepito"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Project Member"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Gómez, Fulanita"
+        }
+       },
+       {
+        "contributorType": {
+         "typeName": "contributorType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "Supervisor"
+        },
+        "contributorName": {
+         "typeName": "contributorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Gómez, Fulanita"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "geospatial": {
+    "name": "geospatial",
+    "fields": [
+     {
+      "typeName": "geographicCoverageDescription",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Colombia, Ecuador, Panamá y Venezuela</p>"
+     },
+     {
+      "typeName": "geographicBoundingBox",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "westLongitude": {
+         "typeName": "westLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-180"
+        },
+        "eastLongitude": {
+         "typeName": "eastLongitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "180"
+        },
+        "northLatitude": {
+         "typeName": "northLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "90"
+        },
+        "southLatitude": {
+         "typeName": "southLatitude",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "-90"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "institutional": {
+    "name": "institutional",
+    "fields": [
+     {
+      "typeName": "access",
+      "multiple": false,
+      "typeClass": "compound",
+      "value": {
+       "accessType": {
+        "typeName": "accessType",
+        "multiple": false,
+        "typeClass": "controlledVocabulary",
+        "value": "Fully open access (internal/external)"
+       }
+      }
+     },
+     {
+      "typeName": "project",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "projectName": {
+         "typeName": "projectName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Riesgo de extinción de escarabajos coprófagos (Coleoptera: Scarabaeidae: Scarabaeinae) endémicos y/o de distribución restringida del género Deltochilum en Colombia: revisión taxonómica y su conocimiento aplicado a la conservación"
+        },
+        "projectID": {
+         "typeName": "projectID",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "ESCARABAJOS-COPROFAGOS"
+        },
+        "projectDescription": {
+         "typeName": "projectDescription",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Conocer el riesgo de extinción de especies de escarabajos coprófagos del género Deltochilum distribuidas en tres regiones colombianas con altos índices de deforestación, con base en los datos obtenidos de la revisión taxonómica de cuatro grupos de especies reconocidos por contener especies nuevas, endémicas y de alto valor de conservación.</p>"
+        },
+        "projectDesignDescription": {
+         "typeName": "projectDesignDescription",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Revisión taxonómica de cuatro grupos de especies: femorale, plebejum, genieri y aequinoctiale. Las evaluaciones de riesgo de extinción se basarán en el criterio B, debido a la escasa información sobre los demás criterios. El criterio B se basa en métricas sobre la distribución geográfica de las especies. Siguiendo el criterio B (UICN 2019) para cada una de las especies se calcularán los parámetros de Área de ocupación (AOO), Extensión de presencia (EOO), Número de presencias únicas, Subpoblaciones y Localidades. La EOO se medirá utilizando un polígono convexo mínimo, el polígono más pequeño en el que ningún ángulo supera los 180 grados y que contiene todos los sitios de ocurrencia. La AOO se medirá calculando el área acumulada de celdas de cuadrícula de 2 km × 2 km ocupadas por la especie en toda su área de distribución. Las Subpoblaciones se considerarán como los registros únicos que superan un radio de 5 km y las localidades se considerarán como los registros únicos que superan un radio de 10 km. Las métricas correponderán al Criterio B de UICN, calculados con el paquete “conR” (Dauby et al. 2017).</p>"
+        },
+        "projectStudyArea": {
+         "typeName": "projectStudyArea",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Colombia, Ecuador, Venezuela, Panamá.</p>"
+        },
+        "projectFunding": {
+         "typeName": "projectFunding",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Este trabajo cuenta con el apoyo de Minciencias (Ministerio de Ciencia, Tecnología e Innovación, Fondo Francisco José de Caldas, Convocatoria N.º 934 de 2023 - N.º 112721-067-2024 - “Riesgo de extinción de escarabajos coprófagos (Coleoptera: Scarabaeidae: Scarabaeinae) endémicos y/o de distribución restringida del género Deltochilum en Colombia: revisión taxonómica y su conocimiento aplicado a la conservación”), con el apoyo del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (investigación posdoctoral). Contrato 24-24-111-182PS entre el Instituto de Investigación de Recursos Biológicos Alexander von Humboldt y Pepito Pérez.</p>"
+        }
+       },
+       {
+        "projectShortName": {
+         "typeName": "projectShortName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "ESCARABAJOS-COPROFAGOS"
+        },
+        "projectID": {
+         "typeName": "projectID",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "24-111"
+        },
+        "projectFunding": {
+         "typeName": "projectFunding",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Convenio: 24-111</p>"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "contractor",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "contractCode": {
+         "typeName": "contractCode",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "24-24-111-182PS"
+        },
+        "contractorName": {
+         "typeName": "contractorName",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Pérez, Pepito"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "acknowledgement",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Este trabajo cuenta con el apoyo de Minciencias (Ministerio de Ciencia, Tecnología e Innovación, Fondo Francisco José de Caldas, Convocatoria N.º 934 de 2023 - N.º 112721-067-2024 - “Riesgo de extinción de escarabajos coprófagos (Coleoptera: Scarabaeidae: Scarabaeinae) endémicos y/o de distribución restringida del género Deltochilum en Colombia: revisión taxonómica y su conocimiento aplicado a la conservación”), con el apoyo del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (Postdoctoral research).</p>"
+     }
+    ]
+   },
+   "externalReferences": {
+    "name": "externalReferences",
+    "fields": [
+     {
+      "typeName": "externalReference",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceURL": {
+         "typeName": "externalReferenceURL",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "http://i2d.humboldt.org.co/ceiba/resource.do?r=escarabajos_deltochilum_lista"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "IPT Ceiba (I2D)"
+        },
+        "externalReferenceOtherId": {
+         "typeName": "externalReferenceOtherId",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "escarabajos_deltochilum_lista"
+        },
+        "externalReferenceNote": {
+         "typeName": "externalReferenceNote",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Migrado desde IPT Ceiba (I2D)"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "This dataset references"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Dauby G., Stévart T., Droissart V., Cosiaux A., Deblauwe V., Simo-Droissart M., Sosef MSM., Lowry II P., Schatz G., Gereau R., Couvreur T. (2017) ConR: An R package to assist large-scale multispecies preliminary conservation assessments using distribution data. Ecology and Evolution , 7, 11292– 11303.</p>"
+        },
+        "externalReferenceDOI": {
+         "typeName": "externalReferenceDOI",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "10.1002/ece3.3704"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "This dataset references"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>González FA, Molano F, Medina CA. (2009). Los subgéneros Calhyboma, Hybomidium y Telhyboma (Coleoptera: Scarabaeidae: Scarabaeinae: Deltochilum) en Colombia. Revista Colombiana de Entomología. 35(2):253–274.</p>"
+        },
+        "externalReferenceDOI": {
+         "typeName": "externalReferenceDOI",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "10.25100/socolen.v35i2.9228"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "This dataset references"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Pérez P, Vaz-de-Mello FZ. (2014) Taxonomic review of the subgenus Hybomidium Shipp 1897 (Coleoptera: Scarabaeidae: Scarabaeinae: Deltochilum). Ann la Société Entomol Fr. 50: 431–476.</p>"
+        },
+        "externalReferenceDOI": {
+         "typeName": "externalReferenceDOI",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "10.1080/00379271.2014.989178"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "This dataset references"
+        },
+        "citationText": {
+         "typeName": "citationText",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>González-Alvarado, A.; Vaz-de-Mello, F.Z. Towards a comprehensive taxonomic revision of the Neotropical dung beetle subgenus Deltochilum (Deltohyboma) Lane, 1946 (Coleoptera: Scarabaeidae: Scarabaeinae): Division into species-groups. PLoS ONE 2021, 16, e0244657</p>"
+        },
+        "externalReferenceDOI": {
+         "typeName": "externalReferenceDOI",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "10.1371/journal.pone.0244657"
+        }
+       },
+       {
+        "externalReferenceType": {
+         "typeName": "externalReferenceType",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "External Copy of the dataset"
+        },
+        "externalReferenceDOI": {
+         "typeName": "externalReferenceDOI",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "10.15472/kqmq6v"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "biologicalMetadata": {
+    "name": "biologicalMetadata",
+    "fields": [
+     {
+      "typeName": "emlShortName",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "escarabajos_deltochilum_lista"
+     },
+     {
+      "typeName": "coreType",
+      "multiple": false,
+      "typeClass": "controlledVocabulary",
+      "value": "Checklist"
+     },
+     {
+      "typeName": "subtype",
+      "multiple": false,
+      "typeClass": "controlledVocabulary",
+      "value": "Thematic inventory"
+     },
+     {
+      "typeName": "purpose",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Recopilar lista de especies del género Deltochilum que cuenten con distribución restringida y/o endémicas de Colombia y países vecinos. Incluyendo las posibles nuevas especies. La lista se basó en previas revisiones de colecciones biológicas y en datos no publicados (observación personal).</p>"
+     },
+     {
+      "typeName": "introduction",
+      "multiple": false,
+      "typeClass": "primitive",
+      "value": "<p>Con base en la experiencia (observación personal) y visitas previas a colecciones biológicas se compiló listado de especies con distribución restringida tanto descritas como no descritas. Con el fin de realizar las revisiones taxonómicas y evaluar el riesgo de extinción de esas especies.</p>"
+     },
+     {
+      "typeName": "taxonomicCoverageDescription",
+      "multiple": true,
+      "typeClass": "primitive",
+      "value": [
+       "<p>Especies y morfoespecies del género Deltochilum.</p>"
+      ]
+     },
+     {
+      "typeName": "taxonomicClassification",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "genus"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum molanoi"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum hypponum"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum luederwaldti"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum cristinae"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum loperaae"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum eurymedon"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum lonciceps"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum abdominale"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum plebejum"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum aequinoctiale"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum erodioides"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum pretiosum"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum haroldi"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       },
+       {
+        "taxonRankValue": {
+         "typeName": "taxonRankValue",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "Deltochilum gigante"
+        },
+        "taxonRankName": {
+         "typeName": "taxonRankName",
+         "multiple": false,
+         "typeClass": "controlledVocabulary",
+         "value": "species"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "emlMethod",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "emlMethodStudyArea": {
+         "typeName": "emlMethodStudyArea",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Colombia, Ecuador, Panamá y Venezuela</p>"
+        },
+        "emlMethodSampling": {
+         "typeName": "emlMethodSampling",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Datos recopilados de colecciones biológicas.</p>"
+        }
+       }
+      ]
+     },
+     {
+      "typeName": "emlMethodStep",
+      "multiple": true,
+      "typeClass": "compound",
+      "value": [
+       {
+        "emlMethodStepNumber": {
+         "typeName": "emlMethodStepNumber",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "1"
+        },
+        "emlMethodStepDescription": {
+         "typeName": "emlMethodStepDescription",
+         "multiple": false,
+         "typeClass": "primitive",
+         "value": "<p>Se seleccionaron 41 posibles taxones, de los cuales 12 son especies válidas, dos sinónimos y 27 morfoespecies de los grupos femorale, plebejum, genieri y aequinoctiale. Estos grupos se realizarán las revisiones taxonómicas con la descripción de especies nuevas. Estas especies fueron seleccionadas con base en la literatura disponible (González et al. 2009; González-Alvarado &amp; Vaz-de Mello, 2014; González-Alvarado &amp; Vaz-de Mello, 2021) e información personal no publicada.</p>"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "files": [
+   {
+    "label": "taxon.tab",
+    "restricted": false,
+    "description": "Darwin Core Archive, core: http://rs.tdwg.org/dwc/terms/Taxon",
+    "categories": [
+     "Data"
+    ],
+    "dataFile": {
+     "id": 5011,
+     "filename": "taxon.tab",
+     "contentType": "text/tab-separated-values",
+     "originalFileFormat": "text/tab-separated-values",
+     "originalFileName": "taxon.tsv",
+     "originalFileSize": 4041,
+     "md5": "d94ebb35a9af504648f926024c032d05"
+    }
+   },
+   {
+    "label": "distribution.tab",
+    "restricted": false,
+    "description": "Darwin Core Archive, extension: http://rs.gbif.org/terms/1.0/Distribution",
+    "categories": [
+     "Data"
+    ],
+    "dataFile": {
+     "id": 5012,
+     "filename": "distribution.tab",
+     "contentType": "text/tab-separated-values",
+     "originalFileFormat": "text/tab-separated-values",
+     "originalFileName": "distribution.tsv",
+     "originalFileSize": 4678,
+     "md5": "50cb0e33a6748f4dce5b804cb31a5196"
+    }
+   }
+  ]
+ }
+}

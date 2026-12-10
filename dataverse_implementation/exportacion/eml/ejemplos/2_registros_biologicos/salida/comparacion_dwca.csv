@@ -1,0 +1,6 @@
+comprobacion,resultado,detalle
+archivos de datos,igual,original: ['occurrence.txt']; rehecho: ['occurrence.txt']
+occurrence.txt: papel,igual,core / core
+occurrence.txt: rowType,igual,http://rs.tdwg.org/dwc/terms/Occurrence / http://rs.tdwg.org/dwc/terms/Occurrence
+occurrence.txt: términos por índice,igual,
+occurrence.txt: filas de datos,igual,85 / 85 filas
