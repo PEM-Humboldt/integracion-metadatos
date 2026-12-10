@@ -1,0 +1,6 @@
+.env
+*.xlsx
+informe_*.csv
+__pycache__/
+.venv/
+.pytest_cache/
