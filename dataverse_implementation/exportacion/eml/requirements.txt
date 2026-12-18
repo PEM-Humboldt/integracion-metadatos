@@ -1,3 +1,0 @@
-# Dependencias de los scripts de este módulo (el exportador en Dataverse no necesita Python).
-# Instalar en un entorno virtual propio del módulo: ver «Preparación» en README.md.
-lxml>=5
